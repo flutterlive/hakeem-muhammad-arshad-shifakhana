@@ -193,7 +193,6 @@
   .chip-row{display:flex;gap:6px;flex-wrap:wrap}
   .chip-course{background:#F7ECD4;border-color:var(--gold);color:var(--gold-d)}
   .more{margin-top:auto;padding-top:6px;font-weight:700;color:var(--gold-d);font-size:.9rem;display:inline-flex;align-items:center;gap:6px}
-  .note-box{margin-top:34px;background:#FDF6DD;border:1px solid #E3CF8D;border-radius:14px;padding:18px 20px;font-size:.9rem;color:#5C4D1C}
 
   /* ---------- Process ---------- */
   .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;position:relative}
@@ -267,7 +266,6 @@
   .social-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
   .social-row a{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--gold);color:var(--green);border-radius:999px;padding:9px 18px;font-weight:600;min-height:44px;text-decoration:none;font-size:.9rem;background:#fff}
   .social-row a:hover{background:var(--gold);color:#fff}
-  .foot-disc{font-size:.83rem;color:var(--mut);border-top:1px solid var(--line);margin-top:36px;padding:20px 0 26px}
   .bottom-bar{background:var(--green);color:#C9D4C2;padding:16px 0;font-size:.85rem}
   .bottom-bar .wrap{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;align-items:center}
   .bottom-bar strong{color:#FFE9A8;font-weight:600}
@@ -304,7 +302,6 @@
   .rel-chips{display:flex;flex-wrap:wrap;gap:9px}
   .rel-chips button{border:1.5px solid var(--gold);background:#fff;color:var(--green);border-radius:999px;padding:8px 16px;font:inherit;font-weight:600;font-size:.88rem;cursor:pointer;min-height:44px}
   .rel-chips button:hover{background:var(--gold);color:#fff}
-  .m-disc{font-size:.8rem;color:var(--mut);border-top:1px dashed var(--line);margin-top:20px;padding-top:12px}
   .m-cta{position:sticky;bottom:0;background:#fff;border-top:1px solid var(--line);padding:14px 26px calc(14px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:10px}
   .m-cta .btn{flex:1;min-width:200px}
   .m-cta .m-cta-note{flex:1 1 100%;margin:0;font-size:.88rem;color:var(--mut)}
@@ -442,7 +439,6 @@
       <button type="button" class="fchip" data-filter="also" aria-pressed="false" data-i18n="catAlso">Also Consult For</button>
     </div>
     <div class="svc-grid" id="svcGrid"></div>
-    <div class="note-box" role="note"><strong data-i18n="noteTitle">Please note:</strong> <span data-i18n="noteBody">Traditional Unani and herbal guidance at Hakeem Muhammad Arshad Shifakhana is supportive care based on traditional practice. It does not replace professional medical advice, diagnosis or treatment. Results vary from person to person. For serious, urgent or worsening conditions, please seek qualified medical care promptly.</span></div>
   </div>
 </section>
 
@@ -665,9 +661,6 @@
         <ul id="footServices"></ul>
       </div>
     </div>
-    <div class="foot-disc">
-      <p style="margin:0"><strong data-i18n="discTitle" style="color:var(--green)">Medical disclaimer:</strong> <span data-i18n="noteBody">Traditional Unani and herbal guidance at Hakeem Muhammad Arshad Shifakhana is supportive care based on traditional practice. It does not replace professional medical advice, diagnosis or treatment. Results vary from person to person. For serious, urgent or worsening conditions, please seek qualified medical care promptly.</span></p>
-    </div>
   </div>
   <div class="scallop sc-beige-green" aria-hidden="true"></div>
   <div class="bottom-bar">
@@ -706,7 +699,6 @@
       <div class="caution"><p id="mCautionBody"></p></div>
       <h4 data-i18n="mRelated">Related services</h4>
       <div class="rel-chips" id="mRelated"></div>
-      <p class="m-disc"><strong data-i18n="discTitle">Medical disclaimer:</strong> <span data-i18n="mDisc">Traditional Unani and herbal guidance is supportive care based on traditional practice. It does not replace professional medical advice, diagnosis or treatment, and results vary from person to person. For serious, urgent or worsening conditions, please seek qualified medical care promptly.</span></p>
     </div>
     <div class="m-cta">
       <p class="m-cta-note" data-i18n="mDelivery">After your concern is discussed, your medicine can be provided online and sent to your home.</p>
@@ -746,7 +738,6 @@ en:{
   svcIntro:"Tap any service to read more about the concern, its common signs and how traditional Unani guidance may support you.",
   fAll:"All Services", catMen:"Men’s Health", catWomen:"Women’s Health", catGeneral:"General & Chronic Care", catAlso:"Also Consult For",
   moreInfo:"More Info",
-  noteTitle:"Please note:", noteBody:"Traditional Unani and herbal guidance at Hakeem Muhammad Arshad Shifakhana is supportive care based on traditional practice. It does not replace professional medical advice, diagnosis or treatment. Results vary from person to person. For serious, urgent or worsening conditions, please seek qualified medical care promptly.",
   procEyebrow:"How It Works", procH2a:"The Consultation", procH2b:"Process", procIntro:"Five clear steps, so you always know what happens next.",
   s1t:"Medical History", s1d:"Your health history and current concerns are noted carefully and privately.",
   s2t:"Lifestyle Assessment", s2d:"Sleep, diet, work and daily routine are reviewed to understand the full picture.",
@@ -795,12 +786,11 @@ en:{
   fmSubmit:"Send Enquiry by Email", fmNote:"This opens your email app with the message ready to send to hakeemarshad85@gmail.com. Nothing is stored on this website.",
   opt1:"General guidance", opt2:"Men’s health", opt3:"Women’s health", opt4:"Joint or back pain", opt5:"Sugar support", opt6:"Skin or respiratory concern", opt7:"Appointment information", opt8:"Other",
   ftBlurb:"Traditional Unani &amp; Herbal Care<br />Hakeem Muhammad Arshad<br />Available 24 Hours",
-  ftExplore:"Explore", discTitle:"Medical disclaimer:",
+  ftExplore:"Explore",
   copyright:"© Hakeem Muhammad Arshad Shifakhana. All rights reserved.",
   mAbout:"About this concern", mSigns:"Common signs people notice", mApproach:"Traditional Unani approach",
   mProcess:"What happens in consultation", mCaution:"Precautions & when to seek medical care", mRelated:"Related services",
-  mEmail:"Email Us", mClose:"Close", mPhotos:"Service photos", mDelivery:"After your concern is discussed, your medicine can be provided online and sent to your home.",
-  mDisc:"Traditional Unani and herbal guidance is supportive care based on traditional practice. It does not replace professional medical advice, diagnosis or treatment, and results vary from person to person. For serious, urgent or worsening conditions, please seek qualified medical care promptly."
+  mEmail:"Email Us", mClose:"Close", mPhotos:"Service photos", mDelivery:"After your concern is discussed, your medicine can be provided online and sent to your home."
 },
 ur:{
   docTitle:"حکیم محمد ارشد شفاخانہ — روایتی یونانی و جڑی بوٹیوں کی دیکھ بھال",
@@ -830,7 +820,6 @@ ur:{
   svcIntro:"کسی بھی خدمت پر کلک کریں اور اس مسئلے، اس کی عام علامات اور روایتی یونانی رہنمائی کے بارے میں مزید پڑھیں۔",
   fAll:"تمام خدمات", catMen:"مردوں کی صحت", catWomen:"خواتین کی صحت", catGeneral:"عام و دائمی دیکھ بھال", catAlso:"ان مسائل کے لیے بھی مشورہ کریں",
   moreInfo:"مزید معلومات",
-  noteTitle:"نوٹ:", noteBody:"حکیم محمد ارشد شفاخانے میں روایتی یونانی اور جڑی بوٹیوں کی رہنمائی روایتی مشق پر مبنی معاون دیکھ بھال ہے۔ یہ پیشہ ورانہ طبی مشورے، تشخیص یا علاج کا متبادل نہیں ہے۔ نتائج ہر شخص کے لیے مختلف ہو سکتے ہیں۔ سنگین، فوری یا بگڑتی ہوئی حالت میں براہ کرم فوری طور پر اہل طبی دیکھ بھال حاصل کریں۔",
   procEyebrow:"طریقہ کار", procH2a:"مشورے کا", procH2b:"طریقہ کار", procIntro:"پانچ واضح مراحل، تاکہ آپ کو ہمیشہ معلوم ہو کہ آگے کیا ہوگا۔",
   s1t:"طبی تاریخ", s1d:"آپ کی صحت کی تاریخ اور موجودہ مسائل احتیاط اور رازداری کے ساتھ نوٹ کیے جاتے ہیں۔",
   s2t:"طرزِ زندگی کا جائزہ", s2d:"نیند، خوراک، کام اور روزمرہ کے معمول کا جائزہ لیا جاتا ہے تاکہ مکمل تصویر سامنے آئے۔",
@@ -879,12 +868,11 @@ ur:{
   fmSubmit:"ای میل کے ذریعے انکوائری بھیجیں", fmNote:"اس سے آپ کی ای میل ایپ کھل جائے گی اور پیغام hakeemarshad85@gmail.com پر بھیجنے کے لیے تیار ہوگا۔ اس ویب سائٹ پر کچھ بھی محفوظ نہیں ہوتا۔",
   opt1:"عام رہنمائی", opt2:"مردوں کی صحت", opt3:"خواتین کی صحت", opt4:"جوڑوں یا کمر کا درد", opt5:"شوگر میں مدد", opt6:"جلد یا سانس کا مسئلہ", opt7:"اپائنٹمنٹ کی معلومات", opt8:"دیگر",
   ftBlurb:"روایتی یونانی و جڑی بوٹیوں کی دیکھ بھال<br />حکیم محمد ارشد<br />24 گھنٹے دستیاب",
-  ftExplore:"دیکھیں", discTitle:"طبی انتباہ:",
+  ftExplore:"دیکھیں",
   copyright:"© حکیم محمد ارشد شفاخانہ۔ جملہ حقوق محفوظ ہیں۔",
   mAbout:"اس مسئلے کے بارے میں", mSigns:"عام علامات جو لوگ محسوس کرتے ہیں", mApproach:"روایتی یونانی طریقہ",
   mProcess:"مشورے میں کیا ہوتا ہے", mCaution:"احتیاطیں اور طبی دیکھ بھال کب حاصل کریں", mRelated:"متعلقہ خدمات",
-  mEmail:"ای میل کریں", mClose:"بند کریں", mPhotos:"خدمت کی تصاویر", mDelivery:"آپ کی تکلیف پر بات کے بعد آپ کی دوا آن لائن فراہم کر کے آپ کے گھر بھیجی جا سکتی ہے۔",
-  mDisc:"روایتی یونانی اور جڑی بوٹیوں کی رہنمائی روایتی مشق پر مبنی معاون دیکھ بھال ہے۔ یہ پیشہ ورانہ طبی مشورے، تشخیص یا علاج کا متبادل نہیں ہے، اور نتائج ہر شخص کے لیے مختلف ہوتے ہیں۔ سنگین، فوری یا بگڑتی ہوئی حالت میں براہ کرم فوری طور پر اہل طبی دیکھ بھال حاصل کریں۔"
+  mEmail:"ای میل کریں", mClose:"بند کریں", mPhotos:"خدمت کی تصاویر", mDelivery:"آپ کی تکلیف پر بات کے بعد آپ کی دوا آن لائن فراہم کر کے آپ کے گھر بھیجی جا سکتی ہے۔"
 }};
 
 var STD_CAU_EN = "Herbal guidance is supportive care. If symptoms are new, severe, persistent or getting worse, please get a medical evaluation from a qualified professional rather than relying on traditional guidance alone.";
