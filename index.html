@@ -127,13 +127,6 @@
   .hero h1 .gold{color:var(--gold)}
   .hero p{color:#D8E2D0;max-width:560px;margin:16px 0 0}
   .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-  .trust{display:flex;flex-wrap:wrap;gap:14px 26px;margin-top:34px}
-  .trust .t{display:flex;gap:11px;align-items:flex-start;max-width:250px}
-  .trust .ic{width:44px;height:44px;flex:none;border-radius:50%;background:rgba(198,154,95,.16);border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold)}
-  .trust .ic svg{width:21px;height:21px}
-  .trust b{display:block;color:#fff;font-size:.9rem;line-height:1.35}
-  .trust span{font-size:.8rem;color:#BFD0B6;line-height:1.45;display:block}
-  body.ur .trust b,body.ur .trust span{line-height:1.9}
   .stats{display:flex;flex-wrap:wrap;margin-top:46px;padding-top:30px;border-top:1px solid rgba(198,154,95,.45)}
   .stat{flex:1 1 150px;text-align:center;padding:4px 14px}
   .stat + .stat{border-inline-start:1px solid rgba(198,154,95,.35)}
@@ -144,11 +137,21 @@
   .hero-frame{border-radius:20px;overflow:hidden;border:2px solid var(--gold);box-shadow:var(--shadow-lg);background:#05231A;aspect-ratio:3/2}
   .hero-frame img{width:100%;height:100%;object-fit:cover;object-position:center center}
 
-  /* ---------- Scalloped section dividers ---------- */
-  .wave{display:block;height:16px;margin:-1px 0;background-repeat:repeat-x;background-size:28px 16px}
-  .wave-down-cream{background-color:var(--cream);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='16' viewBox='0 0 28 16'%3E%3Cpath d='M0 0h28v5q-7 10-14 0Q7 15 0 5z' fill='%230B3D2E'/%3E%3C/svg%3E")}
-  .wave-up-cream{background-color:var(--cream);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='16' viewBox='0 0 28 16'%3E%3Cpath d='M0 16V11Q7 1 14 11Q21 1 28 11v5z' fill='%230B3D2E'/%3E%3C/svg%3E")}
-  .wave-down-beige{background-color:var(--beige);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='16' viewBox='0 0 28 16'%3E%3Cpath d='M0 0h28v5q-7 10-14 0Q7 15 0 5z' fill='%230B3D2E'/%3E%3C/svg%3E")}
+  /* ---------- Scalloped section dividers ----------
+     One consistent style everywhere: a row of true semicircular scallops.
+     The strip carries the UPPER section's colour as its background, and the
+     NEXT section's colour rises into it as half-circle bumps — the same edge
+     as the reference screenshot (cream over deep green). */
+  .scallop{display:block;height:16px;margin:-1px 0;background-repeat:repeat-x;background-size:40px 16px}
+  .sc-green-cream{background-color:var(--green);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 16V10a10 10 0 0 1 20 0a10 10 0 0 1 20 0v6z' fill='%23F6F3E8'/%3E%3C/svg%3E")}
+  .sc-green-beige{background-color:var(--green);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 16V10a10 10 0 0 1 20 0a10 10 0 0 1 20 0v6z' fill='%23F1EAD3'/%3E%3C/svg%3E")}
+  .sc-beige-green{background-color:var(--beige);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 16V10a10 10 0 0 1 20 0a10 10 0 0 1 20 0v6z' fill='%230B3D2E'/%3E%3C/svg%3E")}
+  .sc-cream-sage{background-color:var(--cream);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 16V10a10 10 0 0 1 20 0a10 10 0 0 1 20 0v6z' fill='%23EEF3EC'/%3E%3C/svg%3E")}
+  .sc-sage-cream{background-color:var(--sage);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 16V10a10 10 0 0 1 20 0a10 10 0 0 1 20 0v6z' fill='%23F6F3E8'/%3E%3C/svg%3E")}
+  .sc-sage-base{background-color:var(--sage);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 16V10a10 10 0 0 1 20 0a10 10 0 0 1 20 0v6z' fill='%23FBFAF5'/%3E%3C/svg%3E")}
+  .sc-base-cream{background-color:var(--base);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 16V10a10 10 0 0 1 20 0a10 10 0 0 1 20 0v6z' fill='%23F6F3E8'/%3E%3C/svg%3E")}
+  .sc-cream-green{background-color:var(--cream);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 16V10a10 10 0 0 1 20 0a10 10 0 0 1 20 0v6z' fill='%230B3D2E'/%3E%3C/svg%3E")}
+  .sc-img-white{background-color:transparent;margin:-16px 0 0;position:relative;z-index:1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 16V10a10 10 0 0 1 20 0a10 10 0 0 1 20 0v6z' fill='%23FFFFFF'/%3E%3C/svg%3E")}
 
   /* ---------- Section headers ---------- */
   .sec-head{max-width:780px;margin:0 auto 38px;text-align:center}
@@ -320,6 +323,7 @@
 <div class="strip">
   <p class="sher" dir="rtl" lang="ur">اے شافی محشر مجھے دستِ شفا دے <span class="sep" aria-hidden="true">✦</span> میں جس کو دوا دوں تو اس کو شفا دے</p>
 </div>
+<div class="scallop sc-green-beige" aria-hidden="true"></div>
 
 <!-- ======= Header ======= -->
 <header class="site">
@@ -367,6 +371,7 @@
     </div>
   </div>
 </header>
+<div class="scallop sc-beige-green" aria-hidden="true"></div>
 
 <!-- ======= Hero ======= -->
 <div class="hero" id="home">
@@ -381,24 +386,6 @@
           <a class="btn btn-gold" href="#services"><span data-i18n="heroCta1">View Services</span> <span aria-hidden="true">→</span></a>
           <a class="btn btn-outline-w" href="https://www.facebook.com/ArshadSabareDawakhana" target="_blank" rel="noopener" data-i18n="heroCta2">Message on Facebook</a>
         </div>
-        <div class="trust">
-          <div class="t">
-            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 4 13c0-4 3-8 8-10 5 2 8 6 8 10a7 7 0 0 1-7 7"/><path d="M12 22V10"/></svg></span>
-            <span><b data-i18n="trust1t">Traditional Unani Guidance</b><span data-i18n="trust1s">Time-tested herbal practice, explained clearly</span></span>
-          </div>
-          <div class="t">
-            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
-            <span><b data-i18n="trust2t">Personalised Care</b><span data-i18n="trust2s">Guidance shaped around your history and routine</span></span>
-          </div>
-          <div class="t">
-            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
-            <span><b data-i18n="trust3t">Available 24 Hours</b><span data-i18n="trust3s">Message or email at any time, day or night</span></span>
-          </div>
-          <div class="t">
-            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span>
-            <span><b data-i18n="trust4t">Medicine Delivered Home</b><span data-i18n="trust4s">Discuss your concern online — your medicine is sent to your home</span></span>
-          </div>
-        </div>
       </div>
       <div class="hero-frame">
         <img src="assets/img-c00f9fc74f.png" data-i18n-alt="heroImgAlt" alt="Natural herbal apothecary arrangement — a honey jar with a honey dipper, a wooden mortar and pestle with fresh mint herbs, an amber cork bottle with a ‘100% Natural’ tag, bowls of seeds and spices, and yellow flowers" width="1536" height="1024" />
@@ -411,7 +398,7 @@
     </div>
   </div>
 </div>
-<div class="wave wave-down-cream" aria-hidden="true"></div>
+<div class="scallop sc-green-cream" aria-hidden="true"></div>
 
 <!-- ======= About ======= -->
 <section id="about" class="band-cream">
@@ -439,6 +426,8 @@
   </div>
 </section>
 
+<div class="scallop sc-cream-sage" aria-hidden="true"></div>
+
 <!-- ======= Services ======= -->
 <section id="services" class="band-sage">
   <div class="wrap">
@@ -459,6 +448,8 @@
   </div>
 </section>
 
+<div class="scallop sc-sage-cream" aria-hidden="true"></div>
+
 <!-- ======= Consultation process ======= -->
 <section id="consultation" class="band-cream">
   <div class="wrap">
@@ -476,6 +467,8 @@
     </div>
   </div>
 </section>
+
+<div class="scallop sc-cream-sage" aria-hidden="true"></div>
 
 <!-- ======= Home delivery ======= -->
 <section id="delivery" class="band-sage">
@@ -496,6 +489,8 @@
     </div>
   </div>
 </section>
+
+<div class="scallop sc-sage-base" aria-hidden="true"></div>
 
 <!-- ======= Why trust us ======= -->
 <section id="why">
@@ -518,6 +513,8 @@
     </div>
   </div>
 </section>
+
+<div class="scallop sc-base-cream" aria-hidden="true"></div>
 
 <!-- ======= Herbal care guidance ======= -->
 <section id="guidance" class="band-cream">
@@ -578,7 +575,7 @@
     </details>
   </div>
 </section>
-<div class="wave wave-up-cream" aria-hidden="true"></div>
+<div class="scallop sc-cream-green" aria-hidden="true"></div>
 
 <!-- ======= Contact ======= -->
 <section id="contact" class="contact-band">
@@ -633,7 +630,7 @@
     </div>
   </div>
 </section>
-<div class="wave wave-down-beige" aria-hidden="true"></div>
+<div class="scallop sc-green-beige" aria-hidden="true"></div>
 
 <!-- ======= Footer ======= -->
 <footer>
@@ -674,6 +671,7 @@
       <p style="margin:0"><strong data-i18n="discTitle" style="color:var(--green)">Medical disclaimer:</strong> <span data-i18n="noteBody">Traditional Unani and herbal guidance at Hakeem Muhammad Arshad Shifakhana is supportive care based on traditional practice. It does not replace professional medical advice, diagnosis or treatment. Results vary from person to person. For serious, urgent or worsening conditions, please seek qualified medical care promptly.</span></p>
     </div>
   </div>
+  <div class="scallop sc-beige-green" aria-hidden="true"></div>
   <div class="bottom-bar">
     <div class="wrap">
       <span data-i18n="copyright">© Hakeem Muhammad Arshad Shifakhana. All rights reserved.</span>
@@ -687,6 +685,7 @@
   <div class="modal">
     <button class="m-close" id="mClose" type="button" aria-label="Close">✕</button>
     <img class="m-img" id="mImg" alt="" />
+    <div class="scallop sc-img-white" aria-hidden="true"></div>
     <div class="m-body">
       <div class="m-galbar">
         <div class="m-thumbs" id="mThumbs" role="group" aria-label="Service photos">
@@ -731,10 +730,8 @@ en:{
   heroP1:"Personalised herbal guidance rooted in traditional Unani practice — for men’s health, women’s health and everyday chronic concerns, discussed patiently and in complete privacy.",
   heroP2:"Led by Hakeem Muhammad Arshad. Contact us for guidance on more health concerns.",
   heroCta1:"View Services", heroCta2:"Message on Facebook",
-  trust1t:"Traditional Unani Guidance", trust1s:"Time-tested herbal practice, explained clearly",
-  trust2t:"Personalised Care", trust2s:"Guidance shaped around your history and routine",
-  trust3t:"Anytime — Available 24 Hours", trust3s:"Message or email at any time, day or night",
-  trust4t:"Medicine Delivered Home", trust4s:"Discuss your concern online — your medicine is sent to your home",
+  trust1t:"Traditional Unani Guidance",
+  trust2t:"Personalised Care",
   stat1l:"Years of Experience", stat2l:"Patient Satisfaction", stat3l:"Patients Treated",
   heroImgAlt:"Natural herbal apothecary arrangement — a honey jar with a honey dipper, a wooden mortar and pestle with fresh mint herbs, an amber cork bottle with a ‘100% Natural’ tag, bowls of seeds and spices, and yellow flowers",
   aboutEyebrow:"About the Shifakhana", aboutH2a:"Care Rooted in", aboutH2b:"Traditional Wisdom",
@@ -817,10 +814,8 @@ ur:{
   heroP1:"روایتی یونانی طریقِ علاج پر مبنی ذاتی نوعیت کی جڑی بوٹیوں کی رہنمائی — مردوں کی صحت، خواتین کی صحت اور روزمرہ کے دائمی مسائل پر صبر اور مکمل رازداری کے ساتھ بات کی جاتی ہے۔",
   heroP2:"حکیم محمد ارشد کی نگرانی میں۔ مزید صحت کے مسائل پر رہنمائی کے لیے ہم سے رابطہ کریں۔",
   heroCta1:"خدمات دیکھیں", heroCta2:"فیس بک پر پیغام بھیجیں",
-  trust1t:"روایتی یونانی رہنمائی", trust1s:"آزمودہ جڑی بوٹیوں کی مشق، واضح طور پر سمجھائی گئی",
-  trust2t:"ذاتی توجہ کے ساتھ دیکھ بھال", trust2s:"آپ کی تاریخ اور معمول کے مطابق تیار کردہ رہنمائی",
-  trust3t:"کبھی بھی — 24 گھنٹے دستیاب", trust3s:"دن ہو یا رات، کسی بھی وقت پیغام یا ای میل کریں",
-  trust4t:"دوا گھر تک پہنچائی جاتی ہے", trust4s:"اپنی تکلیف آن لائن بتائیں — آپ کی دوا آپ کے گھر بھیج دی جائے گی",
+  trust1t:"روایتی یونانی رہنمائی",
+  trust2t:"ذاتی توجہ کے ساتھ دیکھ بھال",
   stat1l:"سال کا تجربہ", stat2l:"مریضوں کا اطمینان", stat3l:"علاج کیے گئے مریض",
   heroImgAlt:"قدرتی جڑی بوٹیوں کی دواخانہ ترتیب — شہد کا جار شہد نکالنے والی لکڑی کے ساتھ، لکڑی کی اوکھلی اور موسل تازہ پودینے کی جڑی بوٹیوں کے ساتھ، کارک والی امبر بوتل جس پر ‘100% Natural’ کا ٹیگ لگا ہے، بیجوں اور مصالحوں کے پیالے اور پیلے پھول",
   aboutEyebrow:"شفاخانے کا تعارف", aboutH2a:"دیکھ بھال جس کی بنیاد", aboutH2b:"روایتی حکمت ہے",
