@@ -868,6 +868,7 @@ var SERVICES = [
  alt2:{en:"A woman relaxing at home with a warm herbal drink",ur:"ایک خاتون گھر میں گرم جڑی بوٹیوں کے مشروب کے ساتھ آرام کر رہی ہے"},
  cap2:{en:"Warm herbal drinks and rest support women's everyday wellness.",ur:"گرم جڑی بوٹیوں کے مشروبات اور آرام خواتین کی روزمرہ صحت کی مدد کرتے ہیں۔"},
  alt:{en:"A woman sitting with a pained expression, holding her lower abdomen with a red highlight showing the area of discomfort",ur:"ایک خاتون تکلیف بھرے تاثر کے ساتھ بیٹھی ہے، پیٹ کے نچلے حصے کو پکڑے ہوئے اور سرخ روشنی تکلیف والے حصے کو نمایاں کر رہی ہے"},
+ cap:{en:"Lower-abdominal discomfort associated with leucorrhea — guidance and traditional herbal support",ur:"لیکوریا سے جڑی پیٹ کے نچلے حصے کی تکلیف — رہنمائی اور روایتی جڑی بوٹیوں کی مدد"},
  t:{en:"Leucorrhea Support",ur:"لیکوریا"},
  s:{en:"Gentle traditional guidance for women’s wellness concerns related to Leucorrhea, with practical diet and lifestyle advice.",ur:"لیکوریا سے متعلق خواتین کی صحت کے مسائل کے لیے نرم روایتی رہنمائی، عملی خوراک و طرزِ زندگی کی نصیحت کے ساتھ۔"},
  a:{en:["Leucorrhea refers to unusual discharge that can leave women feeling weak, tired and uncomfortable. Many women delay asking for help because the topic feels private.","At the Shifakhana, women’s concerns are heard patiently and privately, and guidance is shaped around your history, routine and comfort."],
@@ -1095,7 +1096,7 @@ var SERVICES = [
   }
   function fillModal(s){
     galItems = [
-      {src:s.img, alt:s.alt[lang], cap:s.alt[lang]},
+      {src:s.img, alt:s.alt[lang], cap:(s.cap ? s.cap[lang] : s.alt[lang])},
       {src:s.img2, alt:s.alt2[lang], cap:s.cap2[lang]}
     ];
     document.getElementById("mThumbImg0").src = s.img;
