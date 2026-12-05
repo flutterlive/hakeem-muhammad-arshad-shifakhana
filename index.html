@@ -1,23 +1,21 @@
 <!doctype html>
-<html lang="ur" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
-<title>حکیم محمد ارشد شفاخانہ — روایتی یونانی و جڑی بوٹیوں کی دیکھ بھال</title>
+<title>Hakeem Muhammad Arshad Shifakhana — Traditional Unani &amp; Herbal Care</title>
 <meta name="description" content="Hakeem Muhammad Arshad Shifakhana offers traditional Unani and herbal guidance with personalised consultation. Available 24 hours — contact by email, Facebook or TikTok." />
+<link rel="canonical" href="https://hakeem-muhammad-arshad-shifakhana.vercel.app/" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Hakeem Muhammad Arshad Shifakhana — Traditional Unani &amp; Herbal Care" />
-<meta property="og:description" content="Traditional Unani and herbal guidance, personalised consultation, available 24 hours." />
 <meta property="og:url" content="https://hakeem-muhammad-arshad-shifakhana.vercel.app/" />
+<meta property="og:title" content="Hakeem Muhammad Arshad Shifakhana — Traditional Unani &amp; Herbal Care" />
+<meta property="og:description" content="Traditional Unani and herbal guidance with personalised consultation — medicine delivered to your home, available 24 hours." />
 <meta property="og:image" content="https://hakeem-muhammad-arshad-shifakhana.vercel.app/assets/og-image.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Hakeem Muhammad Arshad Shifakhana — Traditional Unani &amp; Herbal Care" />
-<meta name="twitter:description" content="Traditional Unani and herbal guidance, personalised consultation, available 24 hours." />
+<meta name="twitter:description" content="Traditional Unani and herbal guidance with personalised consultation — medicine delivered to your home, available 24 hours." />
 <meta name="twitter:image" content="https://hakeem-muhammad-arshad-shifakhana.vercel.app/assets/og-image.jpg" />
-<link rel="canonical" href="https://hakeem-muhammad-arshad-shifakhana.vercel.app/" />
 <link rel="icon" type="image/png" href="assets/img-bd037c8a53.png" />
 <link rel="apple-touch-icon" href="assets/img-bd037c8a53.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -31,7 +29,7 @@
   "description": "Traditional Unani and herbal care with personalised consultation. Available 24 hours.",
   "email": "hakeemarshad85@gmail.com",
   "image": "https://hakeem-muhammad-arshad-shifakhana.vercel.app/assets/og-image.jpg",
-  "logo": "https://hakeem-muhammad-arshad-shifakhana.vercel.app/assets/img-9ef762814b.png",
+  "logo": "assets/img-9ef762814b.png",
   "openingHours": "Mo-Su 00:00-24:00",
   "sameAs": [
     "https://www.facebook.com/ArshadSabareDawakhana",
@@ -136,8 +134,21 @@
   .trust b{display:block;color:#fff;font-size:.9rem;line-height:1.35}
   .trust span{font-size:.8rem;color:#BFD0B6;line-height:1.45;display:block}
   body.ur .trust b,body.ur .trust span{line-height:1.9}
-  .hero-frame{border-radius:20px;overflow:hidden;border:2px solid var(--gold);box-shadow:var(--shadow-lg);background:#05231A}
-  .hero-frame img{width:100%;height:auto}
+  .stats{display:flex;flex-wrap:wrap;margin-top:46px;padding-top:30px;border-top:1px solid rgba(198,154,95,.45)}
+  .stat{flex:1 1 150px;text-align:center;padding:4px 14px}
+  .stat + .stat{border-inline-start:1px solid rgba(198,154,95,.35)}
+  .stat .num{display:block;font-family:"Poppins",sans-serif;font-size:clamp(1.8rem,4.2vw,2.5rem);font-weight:800;line-height:1.1;color:var(--gold)}
+  .stat .lbl{display:block;margin-top:5px;font-size:.9rem;color:#D8E2D0}
+  body.ur .stat .lbl{line-height:1.9}
+  @media (max-width:600px){ .stat{flex:1 1 100%;padding:10px 14px} .stat + .stat{border-inline-start:0;border-top:1px solid rgba(198,154,95,.25)} }
+  .hero-frame{border-radius:20px;overflow:hidden;border:2px solid var(--gold);box-shadow:var(--shadow-lg);background:#05231A;aspect-ratio:3/2}
+  .hero-frame img{width:100%;height:100%;object-fit:cover;object-position:center center}
+
+  /* ---------- Scalloped section dividers ---------- */
+  .wave{display:block;height:16px;margin:-1px 0;background-repeat:repeat-x;background-size:28px 16px}
+  .wave-down-cream{background-color:var(--cream);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='16' viewBox='0 0 28 16'%3E%3Cpath d='M0 0h28v5q-7 10-14 0Q7 15 0 5z' fill='%230B3D2E'/%3E%3C/svg%3E")}
+  .wave-up-cream{background-color:var(--cream);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='16' viewBox='0 0 28 16'%3E%3Cpath d='M0 16V11Q7 1 14 11Q21 1 28 11v5z' fill='%230B3D2E'/%3E%3C/svg%3E")}
+  .wave-down-beige{background-color:var(--beige);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='16' viewBox='0 0 28 16'%3E%3Cpath d='M0 0h28v5q-7 10-14 0Q7 15 0 5z' fill='%230B3D2E'/%3E%3C/svg%3E")}
 
   /* ---------- Section headers ---------- */
   .sec-head{max-width:780px;margin:0 auto 38px;text-align:center}
@@ -293,12 +304,17 @@
   .m-disc{font-size:.8rem;color:var(--mut);border-top:1px dashed var(--line);margin-top:20px;padding-top:12px}
   .m-cta{position:sticky;bottom:0;background:#fff;border-top:1px solid var(--line);padding:14px 26px calc(14px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:10px}
   .m-cta .btn{flex:1;min-width:200px}
+  .m-cta .m-cta-note{flex:1 1 100%;margin:0;font-size:.88rem;color:var(--mut)}
+  .steps-3{grid-template-columns:repeat(3,1fr)}
+  @media (min-width:981px){ .steps-3::before{left:17%;right:17%} }
+  @media (max-width:980px){ .steps-3{grid-template-columns:1fr 1fr} }
+  @media (max-width:560px){ .steps-3{grid-template-columns:1fr} }
   .btn-outline-g{border-color:var(--green);color:var(--green);background:#fff}
   .btn-outline-g:hover{background:var(--sage)}
   @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} .svc-card{transition:none} }
 </style>
 </head>
-<body class="ur">
+<body>
 
 <!-- ======= Micro strip ======= -->
 <div class="strip">
@@ -326,8 +342,8 @@
       </nav>
       <div class="head-actions">
         <div class="lang-pill" role="group" aria-label="Language / زبان">
-          <button type="button" id="langEn" aria-pressed="false">EN</button>
-          <button type="button" id="langUr" class="urb" aria-pressed="true">اردو</button>
+          <button type="button" id="langEn" aria-pressed="true">EN</button>
+          <button type="button" id="langUr" class="urb" aria-pressed="false">اردو</button>
         </div>
         <a class="btn btn-gold btn-cta" href="#contact" data-i18n="ctaBook">Book Consultation</a>
         <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="drawer"><span data-i18n="menu">Menu</span> ☰</button>
@@ -337,8 +353,8 @@
       <div class="d-row">
         <strong data-i18n="langLabel" style="color:var(--green)">Language</strong>
         <div class="lang-pill" role="group" aria-label="Language / زبان">
-          <button type="button" id="langEnM" aria-pressed="false">EN</button>
-          <button type="button" id="langUrM" class="urb" aria-pressed="true">اردو</button>
+          <button type="button" id="langEnM" aria-pressed="true">EN</button>
+          <button type="button" id="langUrM" class="urb" aria-pressed="false">اردو</button>
         </div>
       </div>
       <a href="#home" data-i18n="navHome">Home</a>
@@ -378,14 +394,24 @@
             <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
             <span><b data-i18n="trust3t">Available 24 Hours</b><span data-i18n="trust3s">Message or email at any time, day or night</span></span>
           </div>
+          <div class="t">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span>
+            <span><b data-i18n="trust4t">Medicine Delivered Home</b><span data-i18n="trust4s">Discuss your concern online — your medicine is sent to your home</span></span>
+          </div>
         </div>
       </div>
       <div class="hero-frame">
-        <img src="assets/img-5cebeefb60.png" data-i18n-alt="heroImgAlt" alt="Banner artwork for Hakeem Muhammad Arshad with a gold mortar and herbs on deep green" width="2033" height="773" />
+        <img src="assets/img-c00f9fc74f.png" data-i18n-alt="heroImgAlt" alt="Natural herbal apothecary arrangement — a honey jar with a honey dipper, a wooden mortar and pestle with fresh mint herbs, an amber cork bottle with a ‘100% Natural’ tag, bowls of seeds and spices, and yellow flowers" width="1536" height="1024" />
       </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="num">20+</span><span class="lbl" data-i18n="stat1l">Years of Experience</span></div>
+      <div class="stat"><span class="num">100%</span><span class="lbl" data-i18n="stat2l">Patient Satisfaction</span></div>
+      <div class="stat"><span class="num">10k+</span><span class="lbl" data-i18n="stat3l">Patients Treated</span></div>
     </div>
   </div>
 </div>
+<div class="wave wave-down-cream" aria-hidden="true"></div>
 
 <!-- ======= About ======= -->
 <section id="about" class="band-cream">
@@ -446,7 +472,27 @@
       <div class="step"><div class="n">2</div><h3 data-i18n="s2t">Lifestyle Assessment</h3><p data-i18n="s2d">Sleep, diet, work and daily routine are reviewed to understand the full picture.</p></div>
       <div class="step"><div class="n">3</div><h3 data-i18n="s3t">Health Evaluation</h3><p data-i18n="s3d">Your concerns are evaluated in the light of traditional Unani principles.</p></div>
       <div class="step"><div class="n">4</div><h3 data-i18n="s4t">Herbal Guidance</h3><p data-i18n="s4d">You receive personalised herbal guidance with clear instructions on use.</p></div>
-      <div class="step"><div class="n">5</div><h3 data-i18n="s5t">Follow-Up Guidance</h3><p data-i18n="s5d">Progress is reviewed and guidance is adjusted, with diet and routine advice.</p></div>
+      <div class="step"><div class="n">5</div><h3 data-i18n="s5t">Follow-Up Guidance</h3><p data-i18n="s5d">Your medicine is provided and sent to your home, and your progress is reviewed with follow-up guidance and diet and routine advice.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Home delivery ======= -->
+<section id="delivery" class="band-sage">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-i18n="delEyebrow">Home Delivery</p>
+      <h2><span data-i18n="delH2a">Medicine Delivered to</span> <span class="gold" data-i18n="delH2b">Your Home</span></h2>
+      <p data-i18n="delIntro">You do not have to travel to the Shifakhana. Discuss your concern online, receive your herbal guidance, and your medicine is provided and sent to your home.</p>
+    </div>
+    <div class="steps steps-3">
+      <div class="step"><div class="n">1</div><h3 data-i18n="d1t">Message Your Concern Online</h3><p data-i18n="d1d">Send a message on Facebook or TikTok, or write by email, and share your concern — privately, at any time, day or night.</p></div>
+      <div class="step"><div class="n">2</div><h3 data-i18n="d2t">Your Concern Is Discussed</h3><p data-i18n="d2d">Your concern is discussed with Hakeem Muhammad Arshad, and you receive personalised herbal guidance with clear instructions.</p></div>
+      <div class="step"><div class="n">3</div><h3 data-i18n="d3t">Medicine Sent to Your Home</h3><p data-i18n="d3d">Your medicine is then provided and sent to your home, with follow-up guidance so your progress can be reviewed.</p></div>
+    </div>
+    <div class="cta-row" style="justify-content:center;margin-top:30px">
+      <a class="btn btn-gold" href="https://www.facebook.com/ArshadSabareDawakhana" target="_blank" rel="noopener" data-i18n="heroCta2">Message on Facebook</a>
+      <a class="btn btn-green" href="mailto:hakeemarshad85@gmail.com" data-i18n="mEmail">Email Us</a>
     </div>
   </div>
 </section>
@@ -526,8 +572,13 @@
       <summary data-i18n="faq6q">What are the clinic timings?</summary>
       <div class="a"><p data-i18n="faq6a">You can contact us anytime — guidance is available 24 hours. Message us on Facebook or TikTok, or write by email, and you will be guided.</p></div>
     </details>
+    <details class="faq">
+      <summary data-i18n="faq7q">Can I get medicine at home?</summary>
+      <div class="a"><p data-i18n-html="faq7a">Yes. Message us on <a href="https://www.facebook.com/ArshadSabareDawakhana" target="_blank" rel="noopener">Facebook</a> or <a href="https://www.tiktok.com/@arshadsabaredawakhana" target="_blank" rel="noopener">TikTok</a>, or write to <a href="mailto:hakeemarshad85@gmail.com">hakeemarshad85@gmail.com</a>. After your concern is discussed and herbal guidance is given, your medicine is provided online and sent to your home.</p></div>
+    </details>
   </div>
 </section>
+<div class="wave wave-up-cream" aria-hidden="true"></div>
 
 <!-- ======= Contact ======= -->
 <section id="contact" class="contact-band">
@@ -535,7 +586,7 @@
     <div class="sec-head">
       <p class="eyebrow" data-i18n="contactEyebrow">Get in Touch</p>
       <h2><span data-i18n="contactH2a">Available</span> <span class="gold" data-i18n="contactH2b">24 Hours</span></h2>
-      <p data-i18n="contactP">Message us on Facebook or TikTok, or write by email, for guidance and appointment information. Your concern will be heard with patience and privacy.</p>
+      <p data-i18n="contactP">Message us on Facebook or TikTok, or write by email, for guidance and appointment information. Your concern will be heard with patience and privacy — and after it is discussed, your medicine can be provided online and sent to your home.</p>
     </div>
     <div class="contact-grid">
       <div class="info-panel">
@@ -554,6 +605,10 @@
         <div class="info-row">
           <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
           <span><b data-i18n="ciHours">Timing</b><span class="v" data-i18n="timingVal">Anytime — Available 24 Hours</span></span>
+        </div>
+        <div class="info-row">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span>
+          <span><b data-i18n="ciDelivery">Home Delivery</b><span class="v" data-i18n="deliveryVal">Medicine provided online &amp; sent to your home</span></span>
         </div>
       </div>
       <form class="form-panel" id="enquiryForm">
@@ -578,6 +633,7 @@
     </div>
   </div>
 </section>
+<div class="wave wave-down-beige" aria-hidden="true"></div>
 
 <!-- ======= Footer ======= -->
 <footer>
@@ -656,6 +712,7 @@
       <p class="m-disc"><strong data-i18n="discTitle">Medical disclaimer:</strong> <span data-i18n="mDisc">Traditional Unani and herbal guidance is supportive care based on traditional practice. It does not replace professional medical advice, diagnosis or treatment, and results vary from person to person. For serious, urgent or worsening conditions, please seek qualified medical care promptly.</span></p>
     </div>
     <div class="m-cta">
+      <p class="m-cta-note" data-i18n="mDelivery">After your concern is discussed, your medicine can be provided online and sent to your home.</p>
       <a class="btn btn-gold" href="https://www.facebook.com/ArshadSabareDawakhana" target="_blank" rel="noopener" data-i18n="heroCta2">Message on Facebook</a>
       <a class="btn btn-outline-g" href="mailto:hakeemarshad85@gmail.com" data-i18n="mEmail">Email Us</a>
     </div>
@@ -677,7 +734,9 @@ en:{
   trust1t:"Traditional Unani Guidance", trust1s:"Time-tested herbal practice, explained clearly",
   trust2t:"Personalised Care", trust2s:"Guidance shaped around your history and routine",
   trust3t:"Anytime — Available 24 Hours", trust3s:"Message or email at any time, day or night",
-  heroImgAlt:"Banner artwork for Hakeem Muhammad Arshad with a gold mortar and herbs on deep green",
+  trust4t:"Medicine Delivered Home", trust4s:"Discuss your concern online — your medicine is sent to your home",
+  stat1l:"Years of Experience", stat2l:"Patient Satisfaction", stat3l:"Patients Treated",
+  heroImgAlt:"Natural herbal apothecary arrangement — a honey jar with a honey dipper, a wooden mortar and pestle with fresh mint herbs, an amber cork bottle with a ‘100% Natural’ tag, bowls of seeds and spices, and yellow flowers",
   aboutEyebrow:"About the Shifakhana", aboutH2a:"Care Rooted in", aboutH2b:"Traditional Wisdom",
   aboutH3:"Hakeem Muhammad Arshad",
   aboutP1:"Hakeem Muhammad Arshad Shifakhana provides traditional Unani and herbal care led by <strong>Hakeem Muhammad Arshad</strong>. Every consultation begins with listening: your history, your daily routine and your concerns are understood first, and guidance follows from there.",
@@ -698,7 +757,12 @@ en:{
   s2t:"Lifestyle Assessment", s2d:"Sleep, diet, work and daily routine are reviewed to understand the full picture.",
   s3t:"Health Evaluation", s3d:"Your concerns are evaluated in the light of traditional Unani principles.",
   s4t:"Herbal Guidance", s4d:"You receive personalised herbal guidance with clear instructions on use.",
-  s5t:"Follow-Up Guidance", s5d:"Progress is reviewed and guidance is adjusted, with diet and routine advice.",
+  s5t:"Follow-Up Guidance", s5d:"Your medicine is provided and sent to your home, and your progress is reviewed with follow-up guidance and diet and routine advice.",
+  delEyebrow:"Home Delivery", delH2a:"Medicine Delivered to", delH2b:"Your Home",
+  delIntro:"You do not have to travel to the Shifakhana. Discuss your concern online, receive your herbal guidance, and your medicine is provided and sent to your home.",
+  d1t:"Message Your Concern Online", d1d:"Send a message on Facebook or TikTok, or write by email, and share your concern — privately, at any time, day or night.",
+  d2t:"Your Concern Is Discussed", d2d:"Your concern is discussed with Hakeem Muhammad Arshad, and you receive personalised herbal guidance with clear instructions.",
+  d3t:"Medicine Sent to Your Home", d3d:"Your medicine is then provided and sent to your home, with follow-up guidance so your progress can be reviewed.",
   whyEyebrow:"Why Patients Choose Us", whyH2a:"Care You Can Approach with", whyH2b:"Confidence",
   w1t:"Personalised Guidance", w1d:"Guidance is shaped around your own history, routine and concerns — never a one-size-fits-all answer.",
   w2t:"Traditional Wisdom", w2d:"Care is grounded in traditional Unani and herbal practice, explained in simple words at every step.",
@@ -724,11 +788,14 @@ en:{
   faq4a:"Yes. Message us on <a href=\"https://www.facebook.com/ArshadSabareDawakhana\" target=\"_blank\" rel=\"noopener\">Facebook</a> or <a href=\"https://www.tiktok.com/@arshadsabaredawakhana\" target=\"_blank\" rel=\"noopener\">TikTok</a>, or write to <a href=\"mailto:hakeemarshad85@gmail.com\">hakeemarshad85@gmail.com</a>, for guidance and appointment information. Share your concern in your message and we will guide you on the next step.",
   faq6q:"What are the clinic timings?",
   faq6a:"You can contact us anytime — guidance is available 24 hours. Message us on Facebook or TikTok, or write by email, and you will be guided.",
+  faq7q:"Can I get medicine at home?",
+  faq7a:"Yes. Message us on <a href=\"https://www.facebook.com/ArshadSabareDawakhana\" target=\"_blank\" rel=\"noopener\">Facebook</a> or <a href=\"https://www.tiktok.com/@arshadsabaredawakhana\" target=\"_blank\" rel=\"noopener\">TikTok</a>, or write to <a href=\"mailto:hakeemarshad85@gmail.com\">hakeemarshad85@gmail.com</a>. After your concern is discussed and herbal guidance is given, your medicine is provided online and sent to your home.",
   faq5q:"Are herbal remedies a replacement for medical treatment?",
   faq5a:"No. Traditional Unani and herbal guidance is supportive care based on traditional practice. It does not replace professional medical advice, diagnosis or treatment, and results vary from person to person. Please continue any prescribed treatment and seek qualified medical care promptly for serious, urgent or worsening conditions.",
   contactEyebrow:"Get in Touch", contactH2a:"Available", contactH2b:"24 Hours",
-  contactP:"Message us on Facebook or TikTok, or write by email, for guidance and appointment information. Your concern will be heard with patience and privacy.",
+  contactP:"Message us on Facebook or TikTok, or write by email, for guidance and appointment information. Your concern will be heard with patience and privacy — and after it is discussed, your medicine can be provided online and sent to your home.",
   ciEmail:"Email", ciFb:"Hakeem Muhammad Arshad — Facebook Page", ciHours:"Timing", timingVal:"Anytime — Available 24 Hours",
+  ciDelivery:"Home Delivery", deliveryVal:"Medicine provided online & sent to your home",
   fmName:"Your name", fmNamePh:"Your full name", fmTopic:"Your concern", fmMsg:"Your message", fmMsgPh:"Briefly describe your concern…",
   fmSubmit:"Send Enquiry by Email", fmNote:"This opens your email app with the message ready to send to hakeemarshad85@gmail.com. Nothing is stored on this website.",
   opt1:"General guidance", opt2:"Men’s health", opt3:"Women’s health", opt4:"Joint, back or cervical pain", opt5:"Sugar / blood pressure support", opt6:"Skin or respiratory concern", opt7:"Appointment information", opt8:"Other",
@@ -737,7 +804,7 @@ en:{
   copyright:"© Hakeem Muhammad Arshad Shifakhana. All rights reserved.",
   mAbout:"About this concern", mSigns:"Common signs people notice", mApproach:"Traditional Unani approach",
   mProcess:"What happens in consultation", mCaution:"Precautions & when to seek medical care", mRelated:"Related services",
-  mEmail:"Email Us", mClose:"Close", mPhotos:"Service photos",
+  mEmail:"Email Us", mClose:"Close", mPhotos:"Service photos", mDelivery:"After your concern is discussed, your medicine can be provided online and sent to your home.",
   mDisc:"Traditional Unani and herbal guidance is supportive care based on traditional practice. It does not replace professional medical advice, diagnosis or treatment, and results vary from person to person. For serious, urgent or worsening conditions, please seek qualified medical care promptly."
 },
 ur:{
@@ -753,7 +820,9 @@ ur:{
   trust1t:"روایتی یونانی رہنمائی", trust1s:"آزمودہ جڑی بوٹیوں کی مشق، واضح طور پر سمجھائی گئی",
   trust2t:"ذاتی توجہ کے ساتھ دیکھ بھال", trust2s:"آپ کی تاریخ اور معمول کے مطابق تیار کردہ رہنمائی",
   trust3t:"کبھی بھی — 24 گھنٹے دستیاب", trust3s:"دن ہو یا رات، کسی بھی وقت پیغام یا ای میل کریں",
-  heroImgAlt:"حکیم محمد ارشد کا بینر — گہرے سبز رنگ پر سنہری اوکھلی اور جڑی بوٹیاں",
+  trust4t:"دوا گھر تک پہنچائی جاتی ہے", trust4s:"اپنی تکلیف آن لائن بتائیں — آپ کی دوا آپ کے گھر بھیج دی جائے گی",
+  stat1l:"سال کا تجربہ", stat2l:"مریضوں کا اطمینان", stat3l:"علاج کیے گئے مریض",
+  heroImgAlt:"قدرتی جڑی بوٹیوں کی دواخانہ ترتیب — شہد کا جار شہد نکالنے والی لکڑی کے ساتھ، لکڑی کی اوکھلی اور موسل تازہ پودینے کی جڑی بوٹیوں کے ساتھ، کارک والی امبر بوتل جس پر ‘100% Natural’ کا ٹیگ لگا ہے، بیجوں اور مصالحوں کے پیالے اور پیلے پھول",
   aboutEyebrow:"شفاخانے کا تعارف", aboutH2a:"دیکھ بھال جس کی بنیاد", aboutH2b:"روایتی حکمت ہے",
   aboutH3:"حکیم محمد ارشد",
   aboutP1:"حکیم محمد ارشد شفاخانہ <strong>حکیم محمد ارشد</strong> کی نگرانی میں روایتی یونانی اور جڑی بوٹیوں کی دیکھ بھال فراہم کرتا ہے۔ ہر مشورہ سننے سے شروع ہوتا ہے: پہلے آپ کی طبی تاریخ، روزمرہ کا معمول اور آپ کے مسائل سمجھے جاتے ہیں، پھر رہنمائی دی جاتی ہے۔",
@@ -774,7 +843,12 @@ ur:{
   s2t:"طرزِ زندگی کا جائزہ", s2d:"نیند، خوراک، کام اور روزمرہ کے معمول کا جائزہ لیا جاتا ہے تاکہ مکمل تصویر سامنے آئے۔",
   s3t:"صحت کی جانچ", s3d:"آپ کے مسائل کا جائزہ روایتی یونانی اصولوں کی روشنی میں لیا جاتا ہے۔",
   s4t:"جڑی بوٹیوں کی رہنمائی", s4d:"آپ کو ذاتی نوعیت کی جڑی بوٹیوں کی رہنمائی واضح ہدایات کے ساتھ دی جاتی ہے۔",
-  s5t:"فالو اپ رہنمائی", s5d:"پیش رفت کا جائزہ لیا جاتا ہے اور خوراک و معمول کی نصیحت کے ساتھ رہنمائی میں تبدیلی کی جاتی ہے۔",
+  s5t:"فالو اپ رہنمائی", s5d:"آپ کی دوا فراہم کر کے آپ کے گھر بھیج دی جاتی ہے، اور خوراک و معمول کی نصیحت کے ساتھ فالو اپ رہنمائی میں آپ کی پیش رفت کا جائزہ لیا جاتا ہے۔",
+  delEyebrow:"گھر تک ڈیلیوری", delH2a:"آپ کی دوا", delH2b:"آپ کے گھر تک",
+  delIntro:"آپ کو شفاخانے آنے کی ضرورت نہیں۔ اپنی تکلیف آن لائن بتائیں، جڑی بوٹیوں کی رہنمائی حاصل کریں، اور آپ کی دوا فراہم کر کے آپ کے گھر بھیج دی جائے گی۔",
+  d1t:"اپنی تکلیف آن لائن بتائیں", d1d:"فیس بک یا ٹک ٹاک پر پیغام بھیجیں یا ای میل لکھیں اور اپنی تکلیف بتائیں — مکمل رازداری کے ساتھ، دن ہو یا رات، کسی بھی وقت۔",
+  d2t:"آپ کی تکلیف پر بات ہوتی ہے", d2d:"آپ کی تکلیف پر حکیم محمد ارشد سے بات ہوتی ہے اور آپ کو واضح ہدایات کے ساتھ ذاتی جڑی بوٹیوں کی رہنمائی دی جاتی ہے۔",
+  d3t:"دوا آپ کے گھر بھیجی جاتی ہے", d3d:"اس کے بعد آپ کی دوا فراہم کر کے آپ کے گھر بھیج دی جاتی ہے، اور فالو اپ رہنمائی بھی دی جاتی ہے تاکہ آپ کی پیش رفت کا جائزہ لیا جا سکے۔",
   whyEyebrow:"مریض ہمیں کیوں منتخب کرتے ہیں", whyH2a:"دیکھ بھال جس پر آپ", whyH2b:"اعتماد کر سکیں",
   w1t:"ذاتی نوعیت کی رہنمائی", w1d:"رہنمائی آپ کی اپنی تاریخ، معمول اور مسائل کے مطابق تیار کی جاتی ہے — سب کے لیے ایک جیسا نسخہ نہیں دیا جاتا۔",
   w2t:"روایتی حکمت", w2d:"دیکھ بھال روایتی یونانی اور جڑی بوٹیوں کی مشق پر مبنی ہے، اور ہر مرحلہ سادہ الفاظ میں سمجھایا جاتا ہے۔",
@@ -798,13 +872,16 @@ ur:{
   faq3a:"آپ کی طبی تاریخ نوٹ کی جاتی ہے، آپ کے طرزِ زندگی اور معمول کا جائزہ لیا جاتا ہے، اور آپ کے مسائل کا جائزہ روایتی یونانی اصولوں کے مطابق لیا جاتا ہے۔ پھر آپ کو ذاتی نوعیت کی جڑی بوٹیوں کی رہنمائی، خوراک و معمول کی نصیحت اور فالو اپ کا منصوبہ دیا جاتا ہے۔",
   faq4q:"کیا میں پیغام کے ذریعے رہنمائی مانگ سکتا ہوں؟",
   faq4a:"جی ہاں۔ رہنمائی اور اپائنٹمنٹ کی معلومات کے لیے ہمیں <a href=\"https://www.facebook.com/ArshadSabareDawakhana\" target=\"_blank\" rel=\"noopener\">فیس بک</a> یا <a href=\"https://www.tiktok.com/@arshadsabaredawakhana\" target=\"_blank\" rel=\"noopener\">ٹک ٹاک</a> پر پیغام بھیجیں، یا <a href=\"mailto:hakeemarshad85@gmail.com\">hakeemarshad85@gmail.com</a> پر ای میل لکھیں۔ اپنے پیغام میں اپنا مسئلہ بتائیں، ہم اگلے قدم کی رہنمائی دیں گے۔",
+  faq7q:"کیا میں گھر بیٹھے دوا حاصل کر سکتا ہوں؟",
+  faq7a:"جی ہاں۔ ہمیں <a href=\"https://www.facebook.com/ArshadSabareDawakhana\" target=\"_blank\" rel=\"noopener\">فیس بک</a> یا <a href=\"https://www.tiktok.com/@arshadsabaredawakhana\" target=\"_blank\" rel=\"noopener\">ٹک ٹاک</a> پر پیغام بھیجیں، یا <a href=\"mailto:hakeemarshad85@gmail.com\">hakeemarshad85@gmail.com</a> پر ای میل لکھیں۔ آپ کی تکلیف پر بات اور جڑی بوٹیوں کی رہنمائی کے بعد آپ کی دوا آن لائن فراہم کر کے آپ کے گھر بھیج دی جاتی ہے۔",
   faq6q:"کلینک کے اوقات کیا ہیں؟",
   faq6a:"آپ کبھی بھی ہم سے رابطہ کر سکتے ہیں — رہنمائی 24 گھنٹے دستیاب ہے۔ فیس بک یا ٹک ٹاک پر پیغام بھیجیں یا ای میل لکھیں، آپ کو رہنمائی دی جائے گی۔",
   faq5q:"کیا جڑی بوٹیوں کے علاج طبی علاج کا متبادل ہیں؟",
   faq5a:"نہیں۔ روایتی یونانی اور جڑی بوٹیوں کی رہنمائی روایتی مشق پر مبنی معاون دیکھ بھال ہے۔ یہ پیشہ ورانہ طبی مشورے، تشخیص یا علاج کا متبادل نہیں ہے، اور نتائج ہر شخص کے لیے مختلف ہوتے ہیں۔ براہ کرم اپنا تجویز کردہ علاج جاری رکھیں اور سنگین، فوری یا بگڑتی ہوئی حالت میں فوری اہل طبی دیکھ بھال حاصل کریں۔",
   contactEyebrow:"رابطہ کریں", contactH2a:"دستیاب", contactH2b:"24 گھنٹے",
-  contactP:"رہنمائی اور اپائنٹمنٹ کی معلومات کے لیے فیس بک یا ٹک ٹاک پر پیغام بھیجیں یا ای میل لکھیں۔ آپ کا مسئلہ صبر اور رازداری کے ساتھ سنا جائے گا۔",
+  contactP:"رہنمائی اور اپائنٹمنٹ کی معلومات کے لیے فیس بک یا ٹک ٹاک پر پیغام بھیجیں یا ای میل لکھیں۔ آپ کا مسئلہ صبر اور رازداری کے ساتھ سنا جائے گا — اور اس پر بات کے بعد آپ کی دوا آن لائن فراہم کر کے آپ کے گھر بھیجی جا سکتی ہے۔",
   ciEmail:"ای میل", ciFb:"حکیم محمد ارشد — فیس بک پیج", ciHours:"اوقات", timingVal:"کبھی بھی — 24 گھنٹے دستیاب",
+  ciDelivery:"گھر تک ڈیلیوری", deliveryVal:"دوا آن لائن فراہم کر کے آپ کے گھر بھیجی جاتی ہے",
   fmName:"آپ کا نام", fmNamePh:"اپنا پورا نام", fmTopic:"آپ کا مسئلہ", fmMsg:"آپ کا پیغام", fmMsgPh:"اپنے مسئلے کی مختصر تفصیل لکھیں…",
   fmSubmit:"ای میل کے ذریعے انکوائری بھیجیں", fmNote:"اس سے آپ کی ای میل ایپ کھل جائے گی اور پیغام hakeemarshad85@gmail.com پر بھیجنے کے لیے تیار ہوگا۔ اس ویب سائٹ پر کچھ بھی محفوظ نہیں ہوتا۔",
   opt1:"عام رہنمائی", opt2:"مردوں کی صحت", opt3:"خواتین کی صحت", opt4:"جوڑوں، کمر یا گردن کا درد", opt5:"شوگر / بلڈ پریشر میں مدد", opt6:"جلد یا سانس کا مسئلہ", opt7:"اپائنٹمنٹ کی معلومات", opt8:"دیگر",
@@ -813,7 +890,7 @@ ur:{
   copyright:"© حکیم محمد ارشد شفاخانہ۔ جملہ حقوق محفوظ ہیں۔",
   mAbout:"اس مسئلے کے بارے میں", mSigns:"عام علامات جو لوگ محسوس کرتے ہیں", mApproach:"روایتی یونانی طریقہ",
   mProcess:"مشورے میں کیا ہوتا ہے", mCaution:"احتیاطیں اور طبی دیکھ بھال کب حاصل کریں", mRelated:"متعلقہ خدمات",
-  mEmail:"ای میل کریں", mClose:"بند کریں", mPhotos:"خدمت کی تصاویر",
+  mEmail:"ای میل کریں", mClose:"بند کریں", mPhotos:"خدمت کی تصاویر", mDelivery:"آپ کی تکلیف پر بات کے بعد آپ کی دوا آن لائن فراہم کر کے آپ کے گھر بھیجی جا سکتی ہے۔",
   mDisc:"روایتی یونانی اور جڑی بوٹیوں کی رہنمائی روایتی مشق پر مبنی معاون دیکھ بھال ہے۔ یہ پیشہ ورانہ طبی مشورے، تشخیص یا علاج کا متبادل نہیں ہے، اور نتائج ہر شخص کے لیے مختلف ہوتے ہیں۔ سنگین، فوری یا بگڑتی ہوئی حالت میں براہ کرم فوری طور پر اہل طبی دیکھ بھال حاصل کریں۔"
 }};
 
@@ -821,11 +898,11 @@ var STD_CAU_EN = "Herbal guidance is supportive care. If symptoms are new, sever
 var STD_CAU_UR = "جڑی بوٹیوں کی رہنمائی معاون دیکھ بھال ہے۔ اگر علامات نئی، شدید، مسلسل یا بڑھتی ہوئی ہوں تو براہ کرم صرف روایتی رہنمائی پر انحصار کرنے کے بجائے کسی اہل طبی ماہر سے جانچ کروائیں۔";
 
 var SERVICES = [
-{id:"shadi-course",cat:"men",img:"assets/img-554421abb4.jpg",img2:"assets/img-c81ddb2d22.jpg",
+{id:"shadi-course",cat:"men",img:"assets/img-554421abb4.jpg",img2:"assets/img-d2c234efca.jpg",
  badge:{en:"Course",ur:"کورس"},
  alt:{en:"A bride and groom in traditional wedding dress holding hands",ur:"روایتی شادی کے لباس میں دلہن اور دلہا ہاتھ تھامے ہوئے"},
- alt2:{en:"Herbal preparations being made by hand in a traditional apothecary",ur:"روایتی دواخانے میں ہاتھ سے جڑی بوٹیوں کی تیاریاں بنائی جا رہی ہیں"},
- cap2:{en:"Herbal support is prepared and planned as part of your personal course.",ur:"جڑی بوٹیوں کی مدد آپ کے ذاتی کورس کے حصے کے طور پر تیار اور طے کی جاتی ہے۔"},
+ alt2:{en:"Transparent male body diagram with the pelvic and reproductive-health area highlighted in green",ur:"شفاف مردانہ جسم کی تصویر جس میں حوضی اور تولیدی صحت کا حصہ سبز رنگ میں نمایاں ہے"},
+ cap2:{en:"A transparent-body view with the pelvic area highlighted in green — the area this pre-marital course supports.",ur:"شفاف جسم کا منظر جس میں حوضی حصہ سبز رنگ میں نمایاں ہے — یہی حصہ اس شادی کورس کی توجہ کا مرکز ہے۔"},
  t:{en:"Shadi Course (Pre-Marital Wellness Course)",ur:"شادی کورس (شادی سے پہلے صحت کی رہنمائی)"},
  s:{en:"A structured pre-marital wellness course for grooms-to-be — health evaluation, diet and lifestyle guidance and traditional herbal support, planned after individual consultation.",ur:"دلہا بننے والوں کے لیے شادی سے پہلے کی صحت کا باقاعدہ کورس — صحت کی جانچ، خوراک و طرزِ زندگی کی رہنمائی اور روایتی جڑی بوٹیوں کی مدد، انفرادی مشورے کے بعد تیار کیا جاتا ہے۔"},
  a:{en:["Marriage is a new chapter of life, and many grooms-to-be quietly carry concerns about weakness, stamina, energy or general health before it. The Shadi Course is a structured pre-marital wellness course that prepares you with honest, personal guidance instead of guesswork or embarrassment.","It is suitable for men preparing for marriage, those who feel weakness or tiredness, and couples who want pre-marital health guidance. Every course begins with an individual consultation, so the plan is personal — the course length and plan are decided after assessment, never sold as a fixed package."],
@@ -835,9 +912,9 @@ var SERVICES = [
  ap:{en:"The course follows the traditional Unani approach: first your health, routine and concerns are understood, then strength and balance are built step by step with herbal guidance, nourishing food, regular sleep and a calmer routine — reviewed and adjusted at follow-up.",ur:"یہ کورس روایتی یونانی طریقے پر چلتا ہے: پہلے آپ کی صحت، معمول اور مسائل سمجھے جاتے ہیں، پھر جڑی بوٹیوں کی رہنمائی، غذائیت بخش خوراک، باقاعدہ نیند اور پُرسکون معمول کے ذریعے قدم بہ قدم قوت اور توازن بنایا جاتا ہے — اور فالو اپ میں جائزہ لے کر تبدیلی کی جاتی ہے۔"},
  cau:{en:"This course is supportive traditional guidance only and does not guarantee any result. If you have diabetes, blood pressure, an infection or persistent weakness, please also get a medical checkup so any underlying condition is treated properly.",ur:"یہ کورس صرف معاون روایتی رہنمائی ہے اور کسی نتیجے کی ضمانت نہیں دیتا۔ اگر آپ کو شوگر، بلڈ پریشر، کوئی انفیکشن یا مسلسل کمزوری ہو تو براہ کرم طبی جانچ بھی کروائیں تاکہ اصل بیماری کا مناسب علاج ہو سکے۔"},
  rel:["mens-weakness","jaryan","ehtelam"]},
-{id:"jaryan",cat:"men",img:"assets/img-efa32f7619.jpg",img2:"assets/img-e4c63860ac.jpg",
- alt2:{en:"Glass jars of dried herbs on traditional apothecary shelves",ur:"روایتی دواخانے کی شیلفوں پر خشک جڑی بوٹیوں کے شیشے کے مرتبان"},
- cap2:{en:"Herbal preparations are selected and stored with care at the Shifakhana.",ur:"شفاخانے میں جڑی بوٹیوں کی تیاریاں احتیاط سے منتخب اور محفوظ کی جاتی ہیں۔"},
+{id:"jaryan",cat:"men",img:"assets/img-efa32f7619.jpg",img2:"assets/img-1bcd9222b8.jpg",
+ alt2:{en:"Transparent male body diagram with the lower urinary and pelvic area highlighted in green",ur:"شفاف مردانہ جسم کی تصویر جس میں نچلا پیشابی اور حوضی حصہ سبز رنگ میں نمایاں ہے"},
+ cap2:{en:"A transparent-body view with the lower urinary area highlighted in green — the area this guidance focuses on.",ur:"شفاف جسم کا منظر جس میں نچلا پیشابی حصہ سبز رنگ میں نمایاں ہے — اسی حصے پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A distressed young man sitting with his head in his hands",ur:"ایک پریشان نوجوان سر ہاتھوں میں تھامے بیٹھا ہے"},
  t:{en:"Jaryan Support",ur:"جریان"},
  s:{en:"Traditional herbal guidance for Jaryan concerns, with personalised advice on routine, diet and rest.",ur:"جریان کے مسائل کے لیے روایتی جڑی بوٹیوں کی رہنمائی، معمول، خوراک اور آرام پر ذاتی نصیحت کے ساتھ۔"},
@@ -846,9 +923,9 @@ var SERVICES = [
  signs:{en:["Involuntary or frequent discharge","Feeling of weakness or low energy","Disturbed sleep or worry about the problem","Reduced confidence"],ur:["غیر ارادی یا بار بار اخراج","کمزوری یا توانائی میں کمی کا احساس","نیند میں خلل یا مسئلے کی فکر","اعتماد میں کمی"]},
  ap:{en:"Traditional Unani practice approaches Jaryan by supporting overall strength and balance: personalised herbal guidance is combined with advice on regular sleep, simple nourishing food, and reducing habits that drain energy.",ur:"روایتی یونانی مشق میں جریان کے لیے مجموعی قوت اور توازن کی مدد کی جاتی ہے: ذاتی جڑی بوٹیوں کی رہنمائی کے ساتھ باقاعدہ نیند، سادہ غذائیت بخش خوراک، اور توانائی ختم کرنے والی عادات کم کرنے کی نصیحت دی جاتی ہے۔"},
  cau:{en:STD_CAU_EN,ur:STD_CAU_UR}, rel:["mens-weakness","ehtelam","nervous"]},
-{id:"mens-weakness",cat:"men",img:"assets/img-8dbcab8b57.jpg",img2:"assets/img-bba0956172.jpg",
- alt2:{en:"A practitioner consulting a male patient across a desk",ur:"ایک ماہر میز پر مرد مریض سے مشورہ کر رہا ہے"},
- cap2:{en:"A private one-to-one consultation, where concerns are heard without hurry.",ur:"نجی انفرادی مشورہ، جہاں مسائل بغیر جلدی کے سنے جاتے ہیں۔"},
+{id:"mens-weakness",cat:"men",img:"assets/img-8dbcab8b57.jpg",img2:"assets/img-d1ca103405.jpg",
+ alt2:{en:"Transparent male body diagram with the pelvic area and energy pathways highlighted in green",ur:"شفاف مردانہ جسم کی تصویر جس میں حوضی حصہ اور توانائی کے راستے سبز رنگ میں نمایاں ہیں"},
+ cap2:{en:"A transparent-body view with the pelvic area and the body's energy pathways highlighted in green.",ur:"شفاف جسم کا منظر جس میں حوضی حصہ اور توانائی کے راستے سبز رنگ میں نمایاں ہیں۔"},
  alt:{en:"A worried man sitting on the edge of a bed while his partner sits turned away behind him",ur:"ایک پریشان شخص بستر کے کنارے بیٹھا ہے جبکہ اس کی شریکِ حیات پیچھے منہ موڑے بیٹھی ہے"},
  t:{en:"Men’s Weakness Support",ur:"مردانہ کمزوری"},
  s:{en:"Supportive Unani guidance for Mardana Kamzori — strength, stamina and overall men’s wellness, tailored to each person.",ur:"مردانہ کمزوری کے لیے معاون یونانی رہنمائی — قوت، برداشت اور مردوں کی مجموعی صحت، ہر شخص کے مطابق۔"},
@@ -857,9 +934,9 @@ var SERVICES = [
  signs:{en:["Low stamina and quick tiredness","General body weakness","Low confidence and stress","Poor sleep or weak appetite"],ur:["برداشت میں کمی اور جلد تھکاوٹ","جسم کی عام کمزوری","اعتماد میں کمی اور ذہنی دباؤ","نیند کی خرابی یا بھوک میں کمی"]},
  ap:{en:"The Unani approach focuses on rebuilding strength gradually: personalised herbal guidance, strength-supporting food advice, better sleep routine and follow-up reviews to adjust guidance as energy improves.",ur:"یونانی طریقے میں قوت کو بتدریج بحال کرنے پر توجہ دی جاتی ہے: ذاتی جڑی بوٹیوں کی رہنمائی، قوت بڑھانے والی خوراک کی نصیحت، بہتر نیند کا معمول اور فالو اپ جائزے تاکہ توانائی بہتر ہونے پر رہنمائی میں تبدیلی کی جا سکے۔"},
  cau:{en:STD_CAU_EN,ur:STD_CAU_UR}, rel:["jaryan","ehtelam","general-weakness"]},
-{id:"ehtelam",cat:"men",img:"assets/img-53d752e303.jpg",img2:"assets/img-ac0f150ce3.jpg",
- alt2:{en:"A man sleeping peacefully in bed at night",ur:"ایک شخص رات کو بستر پر پُرسکون سو رہا ہے"},
- cap2:{en:"Regular, restful sleep is a key part of the guidance for Ehtelam.",ur:"باقاعدہ اور پُرسکون نیند احتلام کی رہنمائی کا اہم حصہ ہے۔"},
+{id:"ehtelam",cat:"men",img:"assets/img-53d752e303.jpg",img2:"assets/img-78b0828ed7.jpg",
+ alt2:{en:"Transparent male body diagram with the lower pelvic area highlighted in green",ur:"شفاف مردانہ جسم کی تصویر جس میں نچلا حوضی حصہ سبز رنگ میں نمایاں ہے"},
+ cap2:{en:"A transparent-body view with the lower pelvic area highlighted in green — the area this guidance focuses on.",ur:"شفاف جسم کا منظر جس میں نچلا حوضی حصہ سبز رنگ میں نمایاں ہے — اسی حصے پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A tired man sitting up in bed in the morning, rubbing his forehead beside an alarm clock",ur:"ایک تھکا ہوا شخص صبح بستر پر بیٹھا الارم گھڑی کے پاس اپنا ماتھا مل رہا ہے"},
  t:{en:"Ehtelam Support",ur:"احتلام"},
  s:{en:"Calm, respectful consultation and traditional guidance for Ehtelam concerns, discussed in complete privacy.",ur:"احتلام کے مسائل کے لیے پُرسکون اور باعزت مشورہ اور روایتی رہنمائی، مکمل رازداری کے ساتھ۔"},
@@ -868,9 +945,9 @@ var SERVICES = [
  signs:{en:["Very frequent nocturnal emission","Worry or embarrassment about it","Feeling of weakness afterwards","Disturbed or light sleep"],ur:["بہت زیادہ بار بار احتلام","اس بارے میں فکر یا شرمندگی","بعد میں کمزوری کا احساس","نیند میں خلل یا ہلکی نیند"]},
  ap:{en:"Traditional guidance combines personalised herbal support with practical routine advice — lighter evening meals, a regular sleep time and calming daily habits — reviewed again at follow-up.",ur:"روایتی رہنمائی میں ذاتی جڑی بوٹیوں کی مدد کے ساتھ عملی معمول کی نصیحت شامل ہوتی ہے — ہلکا شام کا کھانا، نیند کا باقاعدہ وقت اور پُرسکون روزمرہ عادات — اور فالو اپ میں دوبارہ جائزہ لیا جاتا ہے۔"},
  cau:{en:STD_CAU_EN,ur:STD_CAU_UR}, rel:["jaryan","mens-weakness","nervous"]},
-{id:"leucorrhea",cat:"women",img:"assets/img-57501c4c77.jpg",img2:"assets/img-566177505e.jpg",
- alt2:{en:"A woman relaxing at home with a warm herbal drink",ur:"ایک خاتون گھر میں گرم جڑی بوٹیوں کے مشروب کے ساتھ آرام کر رہی ہے"},
- cap2:{en:"Warm herbal drinks and rest support women's everyday wellness.",ur:"گرم جڑی بوٹیوں کے مشروبات اور آرام خواتین کی روزمرہ صحت کی مدد کرتے ہیں۔"},
+{id:"leucorrhea",cat:"women",img:"assets/img-57501c4c77.jpg",img2:"assets/img-f05602810e.jpg",
+ alt2:{en:"Transparent female body diagram with the lower abdomen and pelvic area highlighted in green",ur:"شفاف خواتین کے جسم کی تصویر جس میں نچلا پیٹ اور حوضی حصہ سبز رنگ میں نمایاں ہے"},
+ cap2:{en:"A transparent-body view with the lower abdomen and pelvic area highlighted in green — the area this guidance focuses on.",ur:"شفاف جسم کا منظر جس میں نچلا پیٹ اور حوضی حصہ سبز رنگ میں نمایاں ہے — اسی حصے پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A woman sitting with a pained expression, holding her lower abdomen with a red highlight showing the area of discomfort",ur:"ایک خاتون تکلیف بھرے تاثر کے ساتھ بیٹھی ہے، پیٹ کے نچلے حصے کو پکڑے ہوئے اور سرخ روشنی تکلیف والے حصے کو نمایاں کر رہی ہے"},
  cap:{en:"Lower-abdominal discomfort associated with leucorrhea — guidance and traditional herbal support",ur:"لیکوریا سے جڑی پیٹ کے نچلے حصے کی تکلیف — رہنمائی اور روایتی جڑی بوٹیوں کی مدد"},
  t:{en:"Leucorrhea Support",ur:"لیکوریا"},
@@ -881,9 +958,9 @@ var SERVICES = [
  ap:{en:"The traditional approach supports women’s overall balance and strength with personalised herbal guidance, plus simple advice on hygiene, rest and nourishing food.",ur:"روایتی طریقے میں ذاتی جڑی بوٹیوں کی رہنمائی کے ذریعے خواتین کے مجموعی توازن اور قوت کی مدد کی جاتی ہے، ساتھ صفائی، آرام اور غذائیت بخش خوراک پر سادہ نصیحت دی جاتی ہے۔"},
  cau:{en:"Herbal guidance is supportive care. Discharge with a strong smell, colour change, fever or pelvic pain can be a sign of infection — please get a medical evaluation promptly in that case.",ur:"جڑی بوٹیوں کی رہنمائی معاون دیکھ بھال ہے۔ تیز بو، رنگ میں تبدیلی، بخار یا پیڑو کے درد کے ساتھ اخراج انفیکشن کی علامت ہو سکتا ہے — ایسی صورت میں براہ کرم فوری طبی جانچ کروائیں۔"},
  rel:["athra","general-weakness","back"]},
-{id:"athra",cat:"women",img:"assets/img-b13fb4f59f.jpg",img2:"assets/img-8185cdbc2c.jpg",
- alt2:{en:"A woman enjoying warm herbal tea with fresh herbs on the table",ur:"ایک خاتون میز پر تازہ جڑی بوٹیوں کے ساتھ گرم جڑی بوٹیوں کی چائے سے لطف اندوز ہو رہی ہے"},
- cap2:{en:"Herbal teas and a gentle daily routine support women's wellness.",ur:"جڑی بوٹیوں کی چائے اور نرم روزمرہ معمول خواتین کی صحت کی مدد کرتا ہے۔"},
+{id:"athra",cat:"women",img:"assets/img-b13fb4f59f.jpg",img2:"assets/img-62703e2065.jpg",
+ alt2:{en:"Transparent female body diagram with the uterus and pelvic area highlighted in green",ur:"شفاف خواتین کے جسم کی تصویر جس میں بچہ دانی اور حوضی حصہ سبز رنگ میں نمایاں ہے"},
+ cap2:{en:"A transparent-body view with the uterus and pelvic area highlighted in green — the area this guidance focuses on.",ur:"شفاف جسم کا منظر جس میں بچہ دانی اور حوضی حصہ سبز رنگ میں نمایاں ہے — اسی حصے پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A close-up of a pregnant woman during a maternal checkup, with ultrasound photos and the practitioner's notes",ur:"زچگی کے معائنے کے دوران حاملہ خاتون کا قریبی منظر، الٹراساؤنڈ تصاویر اور ماہر کے نوٹس کے ساتھ"},
  t:{en:"Athra Support",ur:"اٹھرہ"},
  s:{en:"Supportive traditional guidance for Athra — a traditional Unani term for women’s reproductive and maternal wellness concerns.",ur:"اٹھرہ کے لیے معاون روایتی رہنمائی — یہ خواتین کی تولیدی اور زچگی کی صحت کے مسائل کے لیے ایک روایتی یونانی اصطلاح ہے۔"},
@@ -893,9 +970,9 @@ var SERVICES = [
  ap:{en:"Traditional Unani guidance for Athra focuses on supporting balance, strength and regular routine, with personalised herbal guidance and diet advice suited to women’s health.",ur:"اٹھرہ کے لیے روایتی یونانی رہنمائی توازن، قوت اور باقاعدہ معمول کی مدد پر توجہ دیتی ہے، جس میں خواتین کی صحت کے مطابق ذاتی جڑی بوٹیوں کی رہنمائی اور خوراک کی نصیحت شامل ہوتی ہے۔"},
  cau:{en:"For pregnancy-related concerns, or any bleeding, severe pain or fever, please seek a medical evaluation from a qualified professional promptly. Herbal guidance must not delay medical care in pregnancy.",ur:"حمل سے متعلق مسائل، یا کسی بھی قسم کے خون بہنے، شدید درد یا بخار کی صورت میں براہ کرم فوری طور پر اہل طبی ماہر سے جانچ کروائیں۔ حمل میں جڑی بوٹیوں کی رہنمائی طبی دیکھ بھال میں تاخیر کا سبب نہیں بننی چاہیے۔"},
  rel:["leucorrhea","general-weakness","nervous"]},
-{id:"paralysis",cat:"general",img:"assets/img-be7ed826b7.jpg",img2:"assets/img-665216b514.jpg",
- alt2:{en:"A patient practising walking with crutches, supported by a therapist",ur:"ایک مریض معالج کی مدد سے بیساکھیوں کے ساتھ چلنے کی مشق کر رہا ہے"},
- cap2:{en:"Guided mobility practice supports recovery, step by step.",ur:"رہنمائی کے ساتھ حرکت کی مشق بحالی میں قدم بہ قدم مدد دیتی ہے۔"},
+{id:"paralysis",cat:"general",img:"assets/img-be7ed826b7.jpg",img2:"assets/img-9528c76e46.jpg",
+ alt2:{en:"Transparent body diagram with the brain, spinal cord and limb nerves highlighted in green",ur:"شفاف جسم کی تصویر جس میں دماغ، ریڑھ کی ہڈی اور اعضاء کے اعصاب سبز رنگ میں نمایاں ہیں"},
+ cap2:{en:"A transparent-body view with the brain, spinal cord and nerves highlighted in green — the pathways this guidance supports.",ur:"شفاف جسم کا منظر جس میں دماغ، ریڑھ کی ہڈی اور اعصاب سبز رنگ میں نمایاں ہیں — یہی راستے اس رہنمائی کی توجہ ہیں۔"},
  alt:{en:"A therapist supporting an older man walking between parallel bars during rehabilitation",ur:"ایک معالج بحالی کے دوران متوازی سلاخوں کے درمیان چلتے بزرگ شخص کی مدد کر رہا ہے"},
  t:{en:"Paralysis (Falij) Support",ur:"فالج"},
  s:{en:"Supportive traditional care and guidance for Falij, alongside rehabilitation and daily routine support.",ur:"فالج کے لیے معاون روایتی دیکھ بھال اور رہنمائی، بحالی اور روزمرہ معمول کی مدد کے ساتھ۔"},
@@ -905,9 +982,9 @@ var SERVICES = [
  ap:{en:"Supportive Unani guidance may include traditional herbal support, massage-oriented routine advice and diet guidance, coordinated with the rehabilitation plan your doctors have set.",ur:"معاون یونانی رہنمائی میں روایتی جڑی بوٹیوں کی مدد، مالش پر مبنی معمول کی نصیحت اور خوراک کی رہنمائی شامل ہو سکتی ہے، جو آپ کے ڈاکٹروں کے مقرر کردہ بحالی کے منصوبے کے ساتھ ہم آہنگ ہوتی ہے۔"},
  cau:{en:"Please continue qualified medical care for paralysis. Sudden weakness, facial drooping or speech change is an emergency — seek urgent medical help immediately.",ur:"براہ کرم فالج کے لیے اہل طبی دیکھ بھال جاری رکھیں۔ اچانک کمزوری، چہرے کا ٹیڑھا ہونا یا بولنے میں تبدیلی ایک ایمرجنسی ہے — فوری طور پر فوری طبی مدد حاصل کریں۔"},
  rel:["nervous","joint","back"]},
-{id:"diabetes",cat:"general",img:"assets/img-c0f15940fd.jpg",img2:"assets/img-bc2f0aa005.jpg",
- alt2:{en:"A balanced meal plate with vegetables, grains and lean protein",ur:"سبزیوں، اناج اور پروٹین والی متوازن کھانے کی پلیٹ"},
- cap2:{en:"A balanced plate — vegetables, grains and lean protein — supports daily sugar care.",ur:"متوازن پلیٹ — سبزیاں، اناج اور پروٹین — روزمرہ شوگر کی دیکھ بھال میں مدد دیتی ہے۔"},
+{id:"diabetes",cat:"general",img:"assets/img-c0f15940fd.jpg",img2:"assets/img-ef6e72ad74.jpg",
+ alt2:{en:"Transparent body diagram with the pancreas highlighted in green",ur:"شفاف جسم کی تصویر جس میں لبلبہ سبز رنگ میں نمایاں ہے"},
+ cap2:{en:"A transparent-body view with the pancreas highlighted in green — the organ this guidance focuses on.",ur:"شفاف جسم کا منظر جس میں لبلبہ سبز رنگ میں نمایاں ہے — اسی عضو پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A person checking blood sugar with a glucometer",ur:"ایک شخص گلوکومیٹر سے شوگر چیک کر رہا ہے"},
  t:{en:"Sugar (Diabetes) Support",ur:"شوگر (ذیابیطس)"},
  s:{en:"Herbal, diet and lifestyle guidance to support daily wellbeing alongside your prescribed care.",ur:"آپ کے تجویز کردہ علاج کے ساتھ روزمرہ کی بہتری کے لیے جڑی بوٹیوں، خوراک اور طرزِ زندگی کی رہنمائی۔"},
@@ -917,9 +994,9 @@ var SERVICES = [
  ap:{en:"The traditional approach combines personalised herbal guidance with practical diet advice — regular meal timings, reduced sugar and refined food, and a daily walk — reviewed at follow-up.",ur:"روایتی طریقے میں ذاتی جڑی بوٹیوں کی رہنمائی عملی خوراک کی نصیحت کے ساتھ ملتی ہے — کھانے کے باقاعدہ اوقات، چینی اور میدے والی غذاؤں میں کمی، اور روزانہ چہل قدمی — اور فالو اپ میں جائزہ لیا جاتا ہے۔"},
  cau:{en:"Please keep regular medical monitoring and follow your doctor’s advice for diabetes. Do not stop or change prescribed medicine because of herbal guidance.",ur:"براہ کرم ذیابیطس کے لیے باقاعدہ طبی نگرانی جاری رکھیں اور اپنے ڈاکٹر کی ہدایت پر عمل کریں۔ جڑی بوٹیوں کی رہنمائی کی وجہ سے تجویز کردہ دوا بند یا تبدیل نہ کریں۔"},
  rel:["bp","general-weakness","kidney"]},
-{id:"bp",cat:"general",img:"assets/img-c9cd504c29.jpg",img2:"assets/img-3652a26c48.jpg",
- alt2:{en:"A man checking his blood pressure at home with a digital monitor",ur:"ایک شخص گھر میں ڈیجیٹل مانیٹر سے اپنا بلڈ پریشر چیک کر رہا ہے"},
- cap2:{en:"Checking your reading at home helps you track your progress.",ur:"گھر پر ریڈنگ چیک کرنا آپ کی پیش رفت کو جانچنے میں مدد دیتا ہے۔"},
+{id:"bp",cat:"general",img:"assets/img-c9cd504c29.jpg",img2:"assets/img-6c881aca7c.jpg",
+ alt2:{en:"Transparent body diagram with the heart and major blood vessels highlighted in green",ur:"شفاف جسم کی تصویر جس میں دل اور بڑی خون کی نالیاں سبز رنگ میں نمایاں ہیں"},
+ cap2:{en:"A transparent-body view with the heart and blood vessels highlighted in green — the system this guidance supports.",ur:"شفاف جسم کا منظر جس میں دل اور خون کی نالیاں سبز رنگ میں نمایاں ہیں — اسی نظام پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A practitioner checking a patient’s blood pressure with a cuff",ur:"ایک ماہر کف کے ساتھ مریض کا بلڈ پریشر چیک کر رہا ہے"},
  t:{en:"Blood Pressure Support",ur:"بلڈ پریشر"},
  s:{en:"Traditional guidance with diet and lifestyle support for everyday balance and routine.",ur:"روزمرہ توازن اور معمول کے لیے خوراک و طرزِ زندگی کی مدد کے ساتھ روایتی رہنمائی۔"},
@@ -929,9 +1006,9 @@ var SERVICES = [
  ap:{en:"Traditional guidance pairs personalised herbal support with lifestyle advice — less salt, calmer routine, regular sleep and gentle daily activity — and encourages keeping a record of your readings.",ur:"روایتی رہنمائی میں ذاتی جڑی بوٹیوں کی مدد طرزِ زندگی کی نصیحت کے ساتھ ملتی ہے — کم نمک، پُرسکون معمول، باقاعدہ نیند اور ہلکی روزانہ سرگرمی — اور آپ کی ریڈنگ کا ریکارڈ رکھنے کی ترغیب دی جاتی ہے۔"},
  cau:{en:"Please continue regular check-ups and prescribed medical care for blood pressure. Very high readings with chest pain, breathlessness or severe headache need urgent medical care.",ur:"براہ کرم بلڈ پریشر کے لیے باقاعدہ جانچ اور تجویز کردہ طبی دیکھ بھال جاری رکھیں۔ سینے کے درد، سانس کی تکلیف یا شدید سر درد کے ساتھ بہت زیادہ ریڈنگ کی صورت میں فوری طبی دیکھ بھال ضروری ہے۔"},
  rel:["diabetes","nervous","general-weakness"]},
-{id:"asthma",cat:"general",img:"assets/img-d7a253826f.jpg",img2:"assets/img-0c963f983e.jpg",
- alt2:{en:"A woman breathing deeply in fresh outdoor air",ur:"ایک خاتون باہر تازہ ہوا میں گہرا سانس لے رہی ہے"},
- cap2:{en:"Fresh air and calm breathing support everyday comfort.",ur:"تازہ ہوا اور پُرسکون سانس روزمرہ آرام کی مدد کرتا ہے۔"},
+{id:"asthma",cat:"general",img:"assets/img-d7a253826f.jpg",img2:"assets/img-15539b01ec.jpg",
+ alt2:{en:"Transparent body diagram with the lungs and airways highlighted in green",ur:"شفاف جسم کی تصویر جس میں پھیپھڑے اور سانس کی نالیاں سبز رنگ میں نمایاں ہیں"},
+ cap2:{en:"A transparent-body view with the lungs and airways highlighted in green — the area this guidance focuses on.",ur:"شفاف جسم کا منظر جس میں پھیپھڑے اور سانس کی نالیاں سبز رنگ میں نمایاں ہیں — اسی حصے پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A woman using an inhaler for breathing relief",ur:"ایک خاتون سانس کی آسانی کے لیے انہیلر استعمال کر رہی ہے"},
  t:{en:"Asthma (Dama) Support",ur:"دمہ"},
  s:{en:"Supportive herbal guidance for breathing comfort, daily routine and seasonal care.",ur:"سانس کے آرام، روزمرہ معمول اور موسمی دیکھ بھال کے لیے معاون جڑی بوٹیوں کی رہنمائی۔"},
@@ -941,9 +1018,9 @@ var SERVICES = [
  ap:{en:"The Unani approach offers supportive herbal guidance with routine advice — avoiding dust and smoke, warm drinks in cold weather and seasonal care — while you continue your prescribed inhalers and treatment.",ur:"یونانی طریقے میں معمول کی نصیحت کے ساتھ معاون جڑی بوٹیوں کی رہنمائی دی جاتی ہے — دھول اور دھوئیں سے پرہیز، سرد موسم میں گرم مشروبات اور موسمی دیکھ بھال — جبکہ آپ اپنے تجویز کردہ انہیلر اور علاج جاری رکھتے ہیں۔"},
  cau:{en:"Please seek qualified medical care for asthma, and urgent care immediately for severe breathing difficulty. Never stop prescribed inhalers because of herbal guidance.",ur:"براہ کرم دمے کے لیے اہل طبی دیکھ بھال حاصل کریں، اور سانس کی شدید تکلیف کی صورت میں فوری دیکھ بھال حاصل کریں۔ جڑی بوٹیوں کی رہنمائی کی وجہ سے تجویز کردہ انہیلر کبھی بند نہ کریں۔"},
  rel:["allergy","nervous","general-weakness"]},
-{id:"joint",cat:"general",img:"assets/img-66e03540a3.jpg",img2:"assets/img-76d0b071fa.jpg",
- alt2:{en:"A therapist examining a patient's knee during physiotherapy",ur:"ایک معالج فزیوتھراپی کے دوران مریض کے گھٹنے کا معائنہ کر رہا ہے"},
- cap2:{en:"Gentle hands-on care and movement support joint comfort.",ur:"نرم عملی دیکھ بھال اور حرکت جوڑوں کے آرام کی مدد کرتی ہے۔"},
+{id:"joint",cat:"general",img:"assets/img-66e03540a3.jpg",img2:"assets/img-bfe4f49cd2.jpg",
+ alt2:{en:"Transparent body diagram with the knee joint highlighted in green",ur:"شفاف جسم کی تصویر جس میں گھٹنے کا جوڑ سبز رنگ میں نمایاں ہے"},
+ cap2:{en:"A transparent-body view with the knee joint highlighted in green — the joint this guidance focuses on.",ur:"شفاف جسم کا منظر جس میں گھٹنے کا جوڑ سبز رنگ میں نمایاں ہے — اسی جوڑ پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A man gripping his knee, with a red highlight showing the painful joint",ur:"ایک شخص اپنا گھٹنا پکڑے ہوئے ہے، سرخ روشنی دردناک جوڑ کو نمایاں کر رہی ہے"},
  t:{en:"Joint Pain Support",ur:"جوڑوں کا درد"},
  s:{en:"Traditional Unani guidance for joint comfort, movement and everyday ease, with practical lifestyle advice.",ur:"جوڑوں کے آرام، حرکت اور روزمرہ آسانی کے لیے روایتی یونانی رہنمائی، عملی طرزِ زندگی کی نصیحت کے ساتھ۔"},
@@ -952,9 +1029,9 @@ var SERVICES = [
  signs:{en:["Pain or stiffness in joints","Morning stiffness","Pain on climbing stairs","Swelling or reduced movement"],ur:["جوڑوں میں درد یا اکڑن","صبح کے وقت اکڑن","سیڑھیاں چڑھنے پر درد","سوجن یا حرکت میں کمی"]},
  ap:{en:"Traditional guidance combines personalised herbal support with practical advice — keeping joints warm, gentle regular movement, weight care and suitable food choices.",ur:"روایتی رہنمائی میں ذاتی جڑی بوٹیوں کی مدد عملی نصیحت کے ساتھ ملتی ہے — جوڑوں کو گرم رکھنا، نرم باقاعدہ حرکت، وزن کا خیال اور مناسب خوراک کا انتخاب۔"},
  cau:{en:STD_CAU_EN,ur:STD_CAU_UR}, rel:["back","cervical","paralysis"]},
-{id:"nervous",cat:"general",img:"assets/img-3828a1dea0.jpg",img2:"assets/img-b7a62738c3.jpg",
- alt2:{en:"A person receiving a relaxing head massage",ur:"ایک شخص آرام دہ سر کی مالش کروا رہا ہے"},
- cap2:{en:"Rest and relaxation help the nerves recover.",ur:"آرام اور سکون اعصاب کی بحالی میں مدد دیتا ہے۔"},
+{id:"nervous",cat:"general",img:"assets/img-3828a1dea0.jpg",img2:"assets/img-0eef2b88a1.jpg",
+ alt2:{en:"Transparent body diagram with the brain and nervous system highlighted in green",ur:"شفاف جسم کی تصویر جس میں دماغ اور اعصابی نظام سبز رنگ میں نمایاں ہے"},
+ cap2:{en:"A transparent-body view with the brain and nervous system highlighted in green — the system this guidance supports.",ur:"شفاف جسم کا منظر جس میں دماغ اور اعصابی نظام سبز رنگ میں نمایاں ہے — اسی نظام پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A man's head in profile with a glowing red highlight over the brain, holding his forehead in pain",ur:"ایک شخص کے سر کا رخ جس میں دماغ نمایاں سرخ روشنی میں دکھایا گیا ہے، درد سے ماتھا پکڑے ہوئے"},
  t:{en:"Nervous Weakness Support",ur:"اعصابی کمزوری"},
  s:{en:"Supportive guidance for strength, rest and daily energy, based on traditional Unani practice and your personal history.",ur:"آپ کی ذاتی تاریخ اور روایتی یونانی مشق کی بنیاد پر قوت، آرام اور روزمرہ توانائی کے لیے معاون رہنمائی۔"},
@@ -963,9 +1040,9 @@ var SERVICES = [
  signs:{en:["Feeling drained or shaky","Poor concentration or forgetfulness","Disturbed sleep","Low tolerance for stress"],ur:["تھکاوٹ یا لرزے کا احساس","توجہ میں کمی یا بھولنا","نیند میں خلل","ذہنی دباؤ برداشت کرنے میں کمی"]},
  ap:{en:"The traditional approach supports the nerves with personalised herbal guidance, nourishing food advice, a calmer daily routine and protected sleep time, reviewed at follow-up.",ur:"روایتی طریقے میں ذاتی جڑی بوٹیوں کی رہنمائی، غذائیت بخش خوراک کی نصیحت، پُرسکون روزمرہ معمول اور نیند کے محفوظ وقت کے ذریعے اعصاب کی مدد کی جاتی ہے، اور فالو اپ میں جائزہ لیا جاتا ہے۔"},
  cau:{en:STD_CAU_EN,ur:STD_CAU_UR}, rel:["general-weakness","mens-weakness","bp"]},
-{id:"piles",cat:"general",img:"assets/img-4906620d3d.jpg",img2:"assets/img-50a3be7548.jpg",
- alt2:{en:"A fibre-rich bowl with lentils, vegetables and grains",ur:"دالوں، سبزیوں اور اناج والا ریشے دار کھانے کا پیالہ"},
- cap2:{en:"Fibre-rich food supports comfortable digestion.",ur:"ریشے دار خوراک آرام دہ ہاضمے کی مدد کرتی ہے۔"},
+{id:"piles",cat:"general",img:"assets/img-4906620d3d.jpg",img2:"assets/img-4b7fb040f7.jpg",
+ alt2:{en:"Transparent body diagram with the lower digestive area highlighted in green",ur:"شفاف جسم کی تصویر جس میں نچلا نظامِ ہضم سبز رنگ میں نمایاں ہے"},
+ cap2:{en:"A transparent-body view with the lower digestive area highlighted in green — the area this guidance focuses on.",ur:"شفاف جسم کا منظر جس میں نچلا نظامِ ہضم سبز رنگ میں نمایاں ہے — اسی حصے پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A man sitting with a red pain highlight, beside a medical diagram showing piles and fissure",ur:"ایک شخص بیٹھا ہے جس کے دردناک حصے پر سرخ روشنی نمایاں ہے، ساتھ بواسیر اور فشر دکھاتی طبی تصویر"},
  t:{en:"Piles (Bawaseer) Support",ur:"بواسیر"},
  s:{en:"Traditional herbal guidance with practical diet advice for comfort and digestive ease.",ur:"آرام اور ہاضمے کی آسانی کے لیے عملی خوراک کی نصیحت کے ساتھ روایتی جڑی بوٹیوں کی رہنمائی۔"},
@@ -975,9 +1052,9 @@ var SERVICES = [
  ap:{en:"Traditional guidance pairs personalised herbal support with fibre-rich food advice, enough water, and avoiding long straining — simple habits that protect comfort day to day.",ur:"روایتی رہنمائی میں ذاتی جڑی بوٹیوں کی مدد ریشے دار خوراک کی نصیحت، کافی پانی، اور دیر تک زور لگانے سے پرہیز کے ساتھ ملتی ہے — یہ سادہ عادات روزمرہ آرام کی حفاظت کرتی ہیں۔"},
  cau:{en:"Bleeding should always be checked medically to rule out other causes. If bleeding is heavy, or there is severe pain or black stool, please seek medical care promptly.",ur:"خون بہنے کی صورت میں دیگر وجوہات کو خارج کرنے کے لیے ہمیشہ طبی جانچ کروانی چاہیے۔ اگر خون زیادہ ہو، شدید درد ہو یا پاخانہ کالا ہو تو براہ کرم فوری طبی دیکھ بھال حاصل کریں۔"},
  rel:["kidney","skin","general-weakness"]},
-{id:"kidney",cat:"also",img:"assets/img-bd20a5eb46.jpg",img2:"assets/img-58d117f3cb.jpg",
- alt2:{en:"A doctor performing an ultrasound scan during a consultation",ur:"ایک ڈاکٹر مشورے کے دوران الٹراساؤنڈ اسکین کر رہا ہے"},
- cap2:{en:"Medical reports and scans help plan the right guidance.",ur:"طبی رپورٹس اور اسکین درست رہنمائی کی منصوبہ بندی میں مدد دیتے ہیں۔"},
+{id:"kidney",cat:"also",img:"assets/img-bd20a5eb46.jpg",img2:"assets/img-81e1dd3390.jpg",
+ alt2:{en:"Transparent body diagram with the kidneys and urinary tract highlighted in green",ur:"شفاف جسم کی تصویر جس میں گردے اور پیشاب کی نالی سبز رنگ میں نمایاں ہے"},
+ cap2:{en:"A transparent-body view with the kidneys and urinary tract highlighted in green — the system this guidance focuses on.",ur:"شفاف جسم کا منظر جس میں گردے اور پیشاب کی نالی سبز رنگ میں نمایاں ہے — اسی نظام پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A man holding his back with both kidneys shown glowing over the painful area",ur:"ایک شخص اپنی کمر پکڑے ہوئے ہے اور دردناک حصے پر دونوں گردے نمایاں روشنی میں دکھائے گئے ہیں"},
  t:{en:"Kidney Stones Support",ur:"گردے کی پتھری"},
  s:{en:"Traditional guidance with hydration, diet and routine advice for kidney stone concerns.",ur:"گردے کی پتھری کے مسائل کے لیے پانی، خوراک اور معمول کی نصیحت کے ساتھ روایتی رہنمائی۔"},
@@ -987,9 +1064,9 @@ var SERVICES = [
  ap:{en:"The traditional approach supports the urinary system with personalised herbal guidance and practical advice — generous water intake spread through the day and diet adjustments based on your stone history.",ur:"روایتی طریقے میں ذاتی جڑی بوٹیوں کی رہنمائی اور عملی نصیحت کے ذریعے پیشاب کے نظام کی مدد کی جاتی ہے — دن بھر میں وقفے وقفے سے وافر پانی پینا اور آپ کی پتھری کی تاریخ کے مطابق خوراک میں تبدیلی۔"},
  cau:{en:"Severe pain, fever, vomiting or inability to pass urine with kidney stones is urgent — please seek emergency medical care. Keep your medical imaging and reports with you at consultation.",ur:"گردے کی پتھری کے ساتھ شدید درد، بخار، قے یا پیشاب نہ آنا فوری صورتحال ہے — براہ کرم ایمرجنسی طبی دیکھ بھال حاصل کریں۔ مشورے کے وقت اپنی طبی تصویریں اور رپورٹس ساتھ رکھیں۔"},
  rel:["bp","diabetes","back"]},
-{id:"skin",cat:"also",img:"assets/img-9e45e51837.jpg",img2:"assets/img-8f0e7828a1.jpg",
- alt2:{en:"Fresh aloe vera gel being applied to the skin by hand",ur:"تازہ ایلوویرا جیل ہاتھ سے جلد پر لگایا جا رہا ہے"},
- cap2:{en:"Fresh aloe and gentle herbal care soothe the skin.",ur:"تازہ ایلوویرا اور نرم جڑی بوٹیوں کی دیکھ بھال جلد کو سکون دیتی ہے۔"},
+{id:"skin",cat:"also",img:"assets/img-9e45e51837.jpg",img2:"assets/img-a7d0784ea5.jpg",
+ alt2:{en:"Transparent body diagram with the skin surface highlighted in green",ur:"شفاف جسم کی تصویر جس میں جلد کی سطح سبز رنگ میں نمایاں ہے"},
+ cap2:{en:"A transparent-body view with the skin's surface highlighted in green — the area this guidance focuses on.",ur:"شفاف جسم کا منظر جس میں جلد کی سطح سبز رنگ میں نمایاں ہے — اسی حصے پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A practitioner examining a patient’s arm skin with a dermatoscope",ur:"ایک ماہر ڈرماٹوسکوپ سے مریض کے بازو کی جلد کا معائنہ کر رہا ہے"},
  t:{en:"Skin Problems",ur:"جلد کے مسائل"},
  s:{en:"Supportive herbal guidance for everyday skin concerns such as dryness, itching and irritation.",ur:"خشکی، خارش اور جلن جیسے روزمرہ جلد کے مسائل کے لیے معاون جڑی بوٹیوں کی رہنمائی۔"},
@@ -998,9 +1075,9 @@ var SERVICES = [
  signs:{en:["Persistent itching","Dry, flaky or irritated patches","Recurring rashes","Skin discomfort affecting sleep"],ur:["مسلسل خارش","خشک، کھردرے یا جلن والے حصے","بار بار دانے نکلنا","جلد کی تکلیف سے نیند متاثر ہونا"]},
  ap:{en:"Traditional guidance combines personalised herbal support with gentle skin-care habits and food advice, avoiding harsh products while the skin settles.",ur:"روایتی رہنمائی میں ذاتی جڑی بوٹیوں کی مدد نرم جلد کی دیکھ بھال کی عادات اور خوراک کی نصیحت کے ساتھ ملتی ہے، اور جلد کے ٹھیک ہونے تک سخت مصنوعات سے پرہیز کیا جاتا ہے۔"},
  cau:{en:STD_CAU_EN,ur:STD_CAU_UR}, rel:["allergy","piles","general-weakness"]},
-{id:"cervical",cat:"also",img:"assets/img-b23fd31747.jpg",img2:"assets/img-860fe5b71f.jpg",
- alt2:{en:"A woman doing a gentle neck stretch in a clinic room",ur:"ایک خاتون کلینک روم میں گردن کی نرم ورزش کر رہی ہے"},
- cap2:{en:"Gentle neck stretches help release stiffness.",ur:"گردن کی نرم ورزش اکڑن دور کرنے میں مدد دیتی ہے۔"},
+{id:"cervical",cat:"also",img:"assets/img-b23fd31747.jpg",img2:"assets/img-106aabc44f.jpg",
+ alt2:{en:"Transparent body diagram with the neck and cervical spine highlighted in green",ur:"شفاف جسم کی تصویر جس میں گردن اور سروائیکل ریڑھ سبز رنگ میں نمایاں ہے"},
+ cap2:{en:"A transparent-body view with the neck and cervical spine highlighted in green — the area this guidance focuses on.",ur:"شفاف جسم کا منظر جس میں گردن اور سروائیکل ریڑھ سبز رنگ میں نمایاں ہے — اسی حصے پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A woman holding the back of her neck, with a red highlight showing the painful area",ur:"ایک خاتون اپنی گردن کا پچھلا حصہ پکڑے ہوئے ہے، سرخ روشنی دردناک حصے کو نمایاں کر رہی ہے"},
  t:{en:"Cervical Pain",ur:"گردن کا درد"},
  s:{en:"Guidance for neck and cervical discomfort, with posture and routine advice.",ur:"گردن کی تکلیف کے لیے رہنمائی، جسمانی انداز اور معمول کی نصیحت کے ساتھ۔"},
@@ -1010,9 +1087,9 @@ var SERVICES = [
  ap:{en:"The traditional approach pairs personalised herbal guidance with posture correction, screen-break habits, a suitable pillow and gentle neck movement advice.",ur:"روایتی طریقے میں ذاتی جڑی بوٹیوں کی رہنمائی جسمانی انداز کی درستگی، اسکرین سے وقفے کی عادات، مناسب تکیے اور گردن کی نرم حرکت کی نصیحت کے ساتھ ملتی ہے۔"},
  cau:{en:"Neck pain after an injury, or with weakness, numbness spreading down the arm, fever or severe headache, needs prompt medical evaluation.",ur:"چوٹ کے بعد گردن کا درد، یا کمزوری، بازو تک پھیلتی سنسناہٹ، بخار یا شدید سر درد کے ساتھ گردن کے درد کی فوری طبی جانچ ضروری ہے۔"},
  rel:["back","joint","nervous"]},
-{id:"back",cat:"also",img:"assets/img-5b46cb7c97.jpg",img2:"assets/img-9040edc927.jpg",
- alt2:{en:"A therapist treating a patient's back on a treatment table",ur:"ایک معالج علاج کی میز پر مریض کی کمر کا علاج کر رہا ہے"},
- cap2:{en:"Hands-on, physiotherapy-style care supports back comfort.",ur:"عملی، فزیوتھراپی طرز کی دیکھ بھال کمر کے آرام کی مدد کرتی ہے۔"},
+{id:"back",cat:"also",img:"assets/img-5b46cb7c97.jpg",img2:"assets/img-c544aabc57.jpg",
+ alt2:{en:"Transparent body diagram with the lower back and lumbar spine highlighted in green",ur:"شفاف جسم کی تصویر جس میں کمر کے نچلے حصے کی ریڑھ سبز رنگ میں نمایاں ہے"},
+ cap2:{en:"A transparent-body view with the lumbar spine highlighted in green — the area this guidance focuses on.",ur:"شفاف جسم کا منظر جس میں کمر کی نچلی ریڑھ سبز رنگ میں نمایاں ہے — اسی حصے پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"An older man holding his lower back, with a glowing highlight along the spine showing the painful area",ur:"ایک بزرگ شخص اپنی کمر کے نچلے حصے کو پکڑے ہوئے ہے، ریڑھ کی ہڈی کے ساتھ نمایاں روشنی دردناک حصہ دکھا رہی ہے"},
  t:{en:"Back Pain",ur:"کمر درد"},
  s:{en:"Traditional support for back comfort, posture and daily movement.",ur:"کمر کے آرام، جسمانی انداز اور روزمرہ حرکت کے لیے روایتی مدد۔"},
@@ -1022,9 +1099,9 @@ var SERVICES = [
  ap:{en:"Traditional guidance combines personalised herbal support with practical advice — posture, lifting technique, gentle movement and a supportive sleeping surface.",ur:"روایتی رہنمائی میں ذاتی جڑی بوٹیوں کی مدد عملی نصیحت کے ساتھ ملتی ہے — جسمانی انداز، وزن اٹھانے کا طریقہ، نرم حرکت اور آرام دہ سونے کی سطح۔"},
  cau:{en:"Back pain with leg weakness, numbness in the saddle area, loss of bladder or bowel control, fever, or after a serious injury needs urgent medical care.",ur:"کمر درد کے ساتھ ٹانگ کی کمزوری، زین والے حصے میں سن ہونا، پیشاب یا پاخانے پر قابو ختم ہونا، بخار، یا شدید چوٹ کے بعد کا درد — ان صورتوں میں فوری طبی دیکھ بھال ضروری ہے۔"},
  rel:["cervical","joint","kidney"]},
-{id:"general-weakness",cat:"also",img:"assets/img-8092624260.jpg",img2:"assets/img-9e5b095200.jpg",
- alt2:{en:"A man enjoying a fresh, nutritious salad meal",ur:"ایک شخص تازہ غذائیت بخش سلاد کھا رہا ہے"},
- cap2:{en:"Regular nourishing meals rebuild strength steadily.",ur:"باقاعدہ غذائیت بخش کھانے قوت کو مستحکم طریقے سے بحال کرتے ہیں۔"},
+{id:"general-weakness",cat:"also",img:"assets/img-8092624260.jpg",img2:"assets/img-5815a6c412.jpg",
+ alt2:{en:"Transparent body diagram with the muscles and core highlighted in green",ur:"شفاف جسم کی تصویر جس میں پٹھے اور جسمانی قوت کے حصے سبز رنگ میں نمایاں ہیں"},
+ cap2:{en:"A transparent-body view with the muscles and core strength areas highlighted in green.",ur:"شفاف جسم کا منظر جس میں پٹھے اور قوت کے حصے سبز رنگ میں نمایاں ہیں۔"},
  alt:{en:"An exhausted man resting his head on his hand with his eyes closed",ur:"ایک تھکا ہوا شخص آنکھیں بند کیے اپنا سر ہاتھ پر ٹکائے ہوئے ہے"},
  t:{en:"General Weakness",ur:"عام کمزوری"},
  s:{en:"Support for strength, appetite, rest and everyday energy.",ur:"قوت، بھوک، آرام اور روزمرہ توانائی کے لیے مدد۔"},
@@ -1034,9 +1111,9 @@ var SERVICES = [
  ap:{en:"The traditional approach rebuilds strength with personalised herbal guidance, regular nourishing meals, protected sleep and a gradual return to daily activity, reviewed at follow-up.",ur:"روایتی طریقے میں ذاتی جڑی بوٹیوں کی رہنمائی، باقاعدہ غذائیت بخش کھانوں، محفوظ نیند اور روزمرہ سرگرمی کی بتدریج واپسی کے ذریعے قوت بحال کی جاتی ہے، اور فالو اپ میں جائزہ لیا جاتا ہے۔"},
  cau:{en:"Unexplained weakness with weight loss, fever, breathlessness or fainting should be medically evaluated to find the cause.",ur:"وزن میں کمی، بخار، سانس پھولنے یا بے ہوشی کے ساتھ بلا وجہ کمزوری کی صورت میں وجہ معلوم کرنے کے لیے طبی جانچ کروانی چاہیے۔"},
  rel:["nervous","mens-weakness","diabetes"]},
-{id:"allergy",cat:"also",img:"assets/img-1da3a4ec86.jpg",img2:"assets/img-4f1f69a6eb.jpg",
- alt2:{en:"A woman inhaling warm herbal steam over a bowl",ur:"ایک خاتون پیالے پر گرم جڑی بوٹیوں کی بھاپ لے رہی ہے"},
- cap2:{en:"Warm herbal steam can ease a blocked nose.",ur:"گرم جڑی بوٹیوں کی بھاپ بند ناک کو کھولنے میں مدد دے سکتی ہے۔"},
+{id:"allergy",cat:"also",img:"assets/img-1da3a4ec86.jpg",img2:"assets/img-008e92ecb5.jpg",
+ alt2:{en:"Transparent body diagram with the nose, sinuses and lungs highlighted in green",ur:"شفاف جسم کی تصویر جس میں ناک، سائنس اور پھیپھڑے سبز رنگ میں نمایاں ہیں"},
+ cap2:{en:"A transparent-body view with the sinuses and lungs highlighted in green — the areas this guidance focuses on.",ur:"شفاف جسم کا منظر جس میں سائنس اور پھیپھڑے سبز رنگ میں نمایاں ہیں — انہی حصوں پر یہ رہنمائی مرکوز ہوتی ہے۔"},
  alt:{en:"A woman sneezing into a tissue during allergy season",ur:"ایک خاتون الرجی کے موسم میں ٹشو میں چھینک رہی ہے"},
  t:{en:"Respiratory & Allergy Support",ur:"سانس اور الرجی"},
  s:{en:"Seasonal breathing and allergy comfort guidance, with trigger and routine advice.",ur:"موسمی سانس اور الرجی کے آرام کی رہنمائی، محرکات اور معمول کی نصیحت کے ساتھ۔"},
@@ -1051,8 +1128,8 @@ var SERVICES = [
 
 <script>
 (function(){
-  var lang = "ur";
-  try { var saved = localStorage.getItem("hmas-lang-v3"); if (saved === "ur" || saved === "en") lang = saved; } catch(e){}
+  var lang = "en";
+  try { var saved = localStorage.getItem("hmas-lang-v4"); if (saved === "ur" || saved === "en") lang = saved; } catch(e){}
   var currentService = null, lastFocus = null, currentFilter = "all";
   var galItems = [], galIndex = 0;
   var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4"><path d="M4 12.5l5 5L20 6.5"/></svg>';
@@ -1149,7 +1226,7 @@ var SERVICES = [
   }
   function applyLang(l){
     lang = l;
-    try { localStorage.setItem("hmas-lang-v3", l); } catch(e){}
+    try { localStorage.setItem("hmas-lang-v4", l); } catch(e){}
     document.documentElement.lang = (l === "ur") ? "ur" : "en";
     document.documentElement.dir = (l === "ur") ? "rtl" : "ltr";
     document.body.classList.toggle("ur", l === "ur");
