@@ -627,7 +627,7 @@
         </select>
         <label for="qMsg" data-i18n="fmMsg">Your message</label>
         <textarea id="qMsg" name="message" required maxlength="1999" data-i18n-ph="fmMsgPh" placeholder="Briefly describe your concern…"></textarea>
-        <button class="btn btn-gold" type="submit" id="qSubmit" style="width:100%" data-i18n="fmSubmit">Send Enquiry</button>
+        <button class="btn btn-gold" type="submit" id="qSubmit" style="width:100%" data-i18n="fmSubmit">Send</button>
         <p class="fnote" data-i18n="fmNote">Your message will be sent directly to the Shifakhana. Please add your mobile number or email so we can contact you back about your concern and home delivery.</p>
       </form>
     </div>
@@ -792,7 +792,7 @@ en:{
   ciEmail:"Email", ciFb:"Hakeem Muhammad Arshad — Facebook Page", ciHours:"Timing", timingVal:"Anytime — Available 24 Hours",
   ciDelivery:"Home Delivery", deliveryVal:"Medicine provided online & sent to your home",
   fmName:"Your name", fmNamePh:"Your full name", fmContact:"Your mobile number or email", fmContactPh:"Mobile number or email — so we can contact you back", fmTopic:"Your concern", fmMsg:"Your message", fmMsgPh:"Briefly describe your concern…",
-  fmSubmit:"Send Enquiry", fmSending:"Sending...", fmSuccess:"Your message has been sent. We will contact you soon.", fmError:"Sorry, your message could not be sent. Please message us on Facebook or TikTok, or email hakeemarshad85@gmail.com instead.", fmNote:"Your message will be sent directly to the Shifakhana. Please add your mobile number or email so we can contact you back about your concern and home delivery.",
+  fmSubmit:"Send", fmSending:"Sending...", fmSuccess:"Your message has been sent. We will contact you soon.", fmError:"Sorry, your message could not be sent. Please message us on Facebook or TikTok, or email hakeemarshad85@gmail.com instead.", fmNote:"Your message will be sent directly to the Shifakhana. Please add your mobile number or email so we can contact you back about your concern and home delivery.",
   opt1:"General guidance", opt2:"Men’s health", opt3:"Women’s health", opt4:"Joint or back pain", opt5:"Sugar support", opt6:"Skin or respiratory concern", opt7:"Appointment information", opt8:"Other",
   ftBlurb:"Traditional Unani &amp; Herbal Care<br />Hakeem Muhammad Arshad<br />Available 24 Hours",
   ftExplore:"Explore",
@@ -874,7 +874,7 @@ ur:{
   ciEmail:"ای میل", ciFb:"حکیم محمد ارشد — فیس بک پیج", ciHours:"اوقات", timingVal:"کبھی بھی — 24 گھنٹے دستیاب",
   ciDelivery:"گھر تک ڈیلیوری", deliveryVal:"دوا آن لائن فراہم کر کے آپ کے گھر بھیجی جاتی ہے",
   fmName:"آپ کا نام", fmNamePh:"اپنا پورا نام", fmContact:"آپ کا موبائل نمبر یا ای میل", fmContactPh:"موبائل نمبر یا ای میل — تاکہ ہم آپ سے رابطہ کر سکیں", fmTopic:"آپ کا مسئلہ", fmMsg:"آپ کا پیغام", fmMsgPh:"اپنے مسئلے کی مختصر تفصیل لکھیں…",
-  fmSubmit:"انکوائری بھیجیں", fmSending:"بھیجا جا رہا ہے...", fmSuccess:"آپ کا پیغام بھیج دیا گیا ہے۔ ہم جلد آپ سے رابطہ کریں گے۔", fmError:"معذرت، آپ کا پیغام نہیں بھیجا جا سکا۔ براہ کرم فیس بک یا ٹک ٹاک پر پیغام بھیجیں، یا hakeemarshad85@gmail.com پر ای میل کریں۔", fmNote:"آپ کا پیغام براہِ راست شفاخانے کو بھیجا جائے گا۔ براہ کرم اپنا موبائل نمبر یا ای میل ضرور لکھیں تاکہ ہم آپ کی تکلیف اور گھر تک دوا کی ڈیلیوری کے بارے میں آپ سے رابطہ کر سکیں۔",
+  fmSubmit:"بھیجیں", fmSending:"بھیجا جا رہا ہے...", fmSuccess:"آپ کا پیغام بھیج دیا گیا ہے۔ ہم جلد آپ سے رابطہ کریں گے۔", fmError:"معذرت، آپ کا پیغام نہیں بھیجا جا سکا۔ براہ کرم فیس بک یا ٹک ٹاک پر پیغام بھیجیں، یا hakeemarshad85@gmail.com پر ای میل کریں۔", fmNote:"آپ کا پیغام براہِ راست شفاخانے کو بھیجا جائے گا۔ براہ کرم اپنا موبائل نمبر یا ای میل ضرور لکھیں تاکہ ہم آپ کی تکلیف اور گھر تک دوا کی ڈیلیوری کے بارے میں آپ سے رابطہ کر سکیں۔",
   opt1:"عام رہنمائی", opt2:"مردوں کی صحت", opt3:"خواتین کی صحت", opt4:"جوڑوں یا کمر کا درد", opt5:"شوگر میں مدد", opt6:"جلد یا سانس کا مسئلہ", opt7:"اپائنٹمنٹ کی معلومات", opt8:"دیگر",
   ftBlurb:"روایتی یونانی و جڑی بوٹیوں کی دیکھ بھال<br />حکیم محمد ارشد<br />24 گھنٹے دستیاب",
   ftExplore:"دیکھیں",
@@ -1278,6 +1278,30 @@ var SERVICES = [
       submitBtn.textContent = T("fmSubmit");
     });
   });
+
+  /* Impressions counter: one count per browser session, stored in
+     Firestore at stats/impressions (count + updatedAt). Fire-and-forget —
+     never blocks rendering, errors are ignored, nothing is shown. */
+  try {
+    if (!sessionStorage.getItem("hmas-impression")) {
+      sessionStorage.setItem("hmas-impression", "1");
+      fetch("https://firestore.googleapis.com/v1/projects/hakeem-m-arshad-shifakhana/databases/(default)/documents:commit?key=AIzaSyB1ZhTHSKRCCi6lq-GQseZAhBtExriW2lM", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          writes: [{
+            transform: {
+              document: "projects/hakeem-m-arshad-shifakhana/databases/(default)/documents/stats/impressions",
+              fieldTransforms: [
+                { fieldPath: "count", increment: { integerValue: "1" } },
+                { fieldPath: "updatedAt", setToServerValue: "REQUEST_TIME" }
+              ]
+            }
+          }]
+        })
+      }).catch(function(){});
+    }
+  } catch(e) {}
 
   applyLang(lang);
   if (window.location.hash && window.location.hash.indexOf("#service-") === 0) {
