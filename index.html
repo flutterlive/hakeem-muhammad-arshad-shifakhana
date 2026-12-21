@@ -250,6 +250,11 @@
   .form-panel input,.form-panel textarea,.form-panel select{width:100%;border-radius:10px;border:1.5px solid var(--line);background:#FDFCF8;color:var(--ink);padding:11px 13px;font:inherit;margin-bottom:16px;min-height:48px}
   .form-panel textarea{min-height:100px;resize:vertical}
   .form-panel .fnote{font-size:.82rem;color:var(--mut);margin:12px 0 0}
+  .form-status{border-radius:12px;padding:13px 15px;font-size:.9rem;line-height:1.6;margin:0 0 16px;display:none}
+  .form-status.show{display:block}
+  .form-status.success{background:#EAF4E6;border:1px solid #9BC48A;color:#244A1E}
+  .form-status.error{background:#FDECEC;border:1px solid #E5A3A3;color:#6B1F1F}
+  .form-panel button[disabled]{opacity:.65;cursor:wait}
 
   /* ---------- Footer ---------- */
   footer{background:var(--beige);border-top:1px solid var(--line);padding:56px 0 0}
@@ -603,10 +608,14 @@
         </div>
       </div>
       <form class="form-panel" id="enquiryForm">
+        <input type="text" name="_honey" value="" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
         <label for="qName" data-i18n="fmName">Your name</label>
-        <input id="qName" name="name" type="text" autocomplete="name" data-i18n-ph="fmNamePh" placeholder="Your full name" />
+        <input id="qName" name="name" type="text" autocomplete="name" required maxlength="99" data-i18n-ph="fmNamePh" placeholder="Your full name" />
+        <label for="qContact" data-i18n="fmContact">Your mobile number or email</label>
+        <input id="qContact" name="contact" type="text" autocomplete="tel" required maxlength="99" data-i18n-ph="fmContactPh" placeholder="Mobile number or email — so we can contact you back" />
         <label for="qTopic" data-i18n="fmTopic">Your concern</label>
-        <select id="qTopic" name="topic">
+        <select id="qTopic" name="topic" required>
           <option data-i18n="opt1">General guidance</option>
           <option data-i18n="opt2">Men’s health</option>
           <option data-i18n="opt3">Women’s health</option>
@@ -617,9 +626,9 @@
           <option data-i18n="opt8">Other</option>
         </select>
         <label for="qMsg" data-i18n="fmMsg">Your message</label>
-        <textarea id="qMsg" name="message" data-i18n-ph="fmMsgPh" placeholder="Briefly describe your concern…"></textarea>
-        <button class="btn btn-gold" type="submit" style="width:100%" data-i18n="fmSubmit">Send Enquiry by Email</button>
-        <p class="fnote" data-i18n="fmNote">This opens your email app with the message ready to send to hakeemarshad85@gmail.com. Nothing is stored on this website.</p>
+        <textarea id="qMsg" name="message" required maxlength="1999" data-i18n-ph="fmMsgPh" placeholder="Briefly describe your concern…"></textarea>
+        <button class="btn btn-gold" type="submit" id="qSubmit" style="width:100%" data-i18n="fmSubmit">Send Enquiry</button>
+        <p class="fnote" data-i18n="fmNote">Your message will be sent directly to the Shifakhana. Please add your mobile number or email so we can contact you back about your concern and home delivery.</p>
       </form>
     </div>
   </div>
@@ -782,8 +791,8 @@ en:{
   contactP:"Message us on Facebook or TikTok, or write by email, for guidance and appointment information. Your concern will be heard with patience and privacy — and after it is discussed, your medicine can be provided online and sent to your home.",
   ciEmail:"Email", ciFb:"Hakeem Muhammad Arshad — Facebook Page", ciHours:"Timing", timingVal:"Anytime — Available 24 Hours",
   ciDelivery:"Home Delivery", deliveryVal:"Medicine provided online & sent to your home",
-  fmName:"Your name", fmNamePh:"Your full name", fmTopic:"Your concern", fmMsg:"Your message", fmMsgPh:"Briefly describe your concern…",
-  fmSubmit:"Send Enquiry by Email", fmNote:"This opens your email app with the message ready to send to hakeemarshad85@gmail.com. Nothing is stored on this website.",
+  fmName:"Your name", fmNamePh:"Your full name", fmContact:"Your mobile number or email", fmContactPh:"Mobile number or email — so we can contact you back", fmTopic:"Your concern", fmMsg:"Your message", fmMsgPh:"Briefly describe your concern…",
+  fmSubmit:"Send Enquiry", fmSending:"Sending...", fmSuccess:"Your message has been sent. We will contact you soon.", fmError:"Sorry, your message could not be sent. Please message us on Facebook or TikTok, or email hakeemarshad85@gmail.com instead.", fmNote:"Your message will be sent directly to the Shifakhana. Please add your mobile number or email so we can contact you back about your concern and home delivery.",
   opt1:"General guidance", opt2:"Men’s health", opt3:"Women’s health", opt4:"Joint or back pain", opt5:"Sugar support", opt6:"Skin or respiratory concern", opt7:"Appointment information", opt8:"Other",
   ftBlurb:"Traditional Unani &amp; Herbal Care<br />Hakeem Muhammad Arshad<br />Available 24 Hours",
   ftExplore:"Explore",
@@ -864,8 +873,8 @@ ur:{
   contactP:"رہنمائی اور اپائنٹمنٹ کی معلومات کے لیے فیس بک یا ٹک ٹاک پر پیغام بھیجیں یا ای میل لکھیں۔ آپ کا مسئلہ صبر اور رازداری کے ساتھ سنا جائے گا — اور اس پر بات کے بعد آپ کی دوا آن لائن فراہم کر کے آپ کے گھر بھیجی جا سکتی ہے۔",
   ciEmail:"ای میل", ciFb:"حکیم محمد ارشد — فیس بک پیج", ciHours:"اوقات", timingVal:"کبھی بھی — 24 گھنٹے دستیاب",
   ciDelivery:"گھر تک ڈیلیوری", deliveryVal:"دوا آن لائن فراہم کر کے آپ کے گھر بھیجی جاتی ہے",
-  fmName:"آپ کا نام", fmNamePh:"اپنا پورا نام", fmTopic:"آپ کا مسئلہ", fmMsg:"آپ کا پیغام", fmMsgPh:"اپنے مسئلے کی مختصر تفصیل لکھیں…",
-  fmSubmit:"ای میل کے ذریعے انکوائری بھیجیں", fmNote:"اس سے آپ کی ای میل ایپ کھل جائے گی اور پیغام hakeemarshad85@gmail.com پر بھیجنے کے لیے تیار ہوگا۔ اس ویب سائٹ پر کچھ بھی محفوظ نہیں ہوتا۔",
+  fmName:"آپ کا نام", fmNamePh:"اپنا پورا نام", fmContact:"آپ کا موبائل نمبر یا ای میل", fmContactPh:"موبائل نمبر یا ای میل — تاکہ ہم آپ سے رابطہ کر سکیں", fmTopic:"آپ کا مسئلہ", fmMsg:"آپ کا پیغام", fmMsgPh:"اپنے مسئلے کی مختصر تفصیل لکھیں…",
+  fmSubmit:"انکوائری بھیجیں", fmSending:"بھیجا جا رہا ہے...", fmSuccess:"آپ کا پیغام بھیج دیا گیا ہے۔ ہم جلد آپ سے رابطہ کریں گے۔", fmError:"معذرت، آپ کا پیغام نہیں بھیجا جا سکا۔ براہ کرم فیس بک یا ٹک ٹاک پر پیغام بھیجیں، یا hakeemarshad85@gmail.com پر ای میل کریں۔", fmNote:"آپ کا پیغام براہِ راست شفاخانے کو بھیجا جائے گا۔ براہ کرم اپنا موبائل نمبر یا ای میل ضرور لکھیں تاکہ ہم آپ کی تکلیف اور گھر تک دوا کی ڈیلیوری کے بارے میں آپ سے رابطہ کر سکیں۔",
   opt1:"عام رہنمائی", opt2:"مردوں کی صحت", opt3:"خواتین کی صحت", opt4:"جوڑوں یا کمر کا درد", opt5:"شوگر میں مدد", opt6:"جلد یا سانس کا مسئلہ", opt7:"اپائنٹمنٹ کی معلومات", opt8:"دیگر",
   ftBlurb:"روایتی یونانی و جڑی بوٹیوں کی دیکھ بھال<br />حکیم محمد ارشد<br />24 گھنٹے دستیاب",
   ftExplore:"دیکھیں",
@@ -1172,6 +1181,13 @@ var SERVICES = [
     ["langEn","langEnM"].forEach(function(id){ document.getElementById(id).setAttribute("aria-pressed", l==="en" ? "true" : "false"); });
     ["langUr","langUrM"].forEach(function(id){ document.getElementById(id).setAttribute("aria-pressed", l==="ur" ? "true" : "false"); });
     document.getElementById("mClose").setAttribute("aria-label", T("mClose"));
+    var _sb = document.getElementById("qSubmit");
+    if (_sb && _sb.disabled) { _sb.textContent = T("fmSending"); }
+    var _st = document.getElementById("formStatus");
+    if (_st && _st.classList.contains("show")) {
+      if (_st.classList.contains("success")) _st.textContent = T("fmSuccess");
+      else if (_st.classList.contains("error")) _st.textContent = T("fmError");
+    }
     renderCards(); renderFootServices();
     if (currentService) { var s = svcById(currentService); if (s) fillModal(s); }
   }
@@ -1206,14 +1222,61 @@ var SERVICES = [
   });
 
   var form = document.getElementById("enquiryForm");
+  var submitBtn = document.getElementById("qSubmit");
+  var statusBox = document.getElementById("formStatus");
+  function showStatus(type){
+    statusBox.className = "form-status show " + type;
+    statusBox.textContent = (type === "success") ? T("fmSuccess") : T("fmError");
+  }
+  function hideStatus(){
+    statusBox.className = "form-status";
+    statusBox.textContent = "";
+  }
   form.addEventListener("submit", function(e){
     e.preventDefault();
-    var name = document.getElementById("qName").value.trim();
-    var topic = document.getElementById("qTopic").value;
-    var msg = document.getElementById("qMsg").value.trim();
-    var subject = "Enquiry — " + topic + (name ? " — " + name : "");
-    var body = "Name: " + (name || "-") + "\nConcern: " + topic + "\n\n" + (msg || "");
-    window.location.href = "mailto:hakeemarshad85@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    var nameEl = document.getElementById("qName");
+    var contactEl = document.getElementById("qContact");
+    var topicEl = document.getElementById("qTopic");
+    var msgEl = document.getElementById("qMsg");
+    var honeyEl = form.querySelector('[name="_honey"]');
+    var name = nameEl.value.trim();
+    var contact = contactEl.value.trim();
+    var topic = topicEl.value;
+    var msg = msgEl.value.trim();
+    if (!name) { nameEl.focus(); return; }
+    if (!contact) { contactEl.focus(); return; }
+    if (!msg) { msgEl.focus(); return; }
+    if (honeyEl && honeyEl.value) {
+      showStatus("success");
+      form.reset();
+      return;
+    }
+    hideStatus();
+    submitBtn.disabled = true;
+    submitBtn.textContent = T("fmSending");
+    var payload = {
+      fields: {
+        name: { stringValue: name },
+        contact: { stringValue: contact },
+        topic: { stringValue: topic },
+        message: { stringValue: msg },
+        createdAt: { timestampValue: new Date().toISOString() }
+      }
+    };
+    fetch("https://firestore.googleapis.com/v1/projects/hakeem-m-arshad-shifakhana/databases/(default)/documents/messages?key=AIzaSyB1ZhTHSKRCCi6lq-GQseZAhBtExriW2lM", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    }).then(function(res){
+      if (res.status !== 200) throw new Error("Firestore request failed");
+      showStatus("success");
+      form.reset();
+    }).catch(function(){
+      showStatus("error");
+    }).finally(function(){
+      submitBtn.disabled = false;
+      submitBtn.textContent = T("fmSubmit");
+    });
   });
 
   applyLang(lang);
