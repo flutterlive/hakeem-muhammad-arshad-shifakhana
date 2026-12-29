@@ -1,9 +1,14 @@
 name: Apply pro patches
-on: {push: {paths: [website-pro-patches.zip]}}
+on: [workflow_dispatch, push]
 permissions: {contents: write}
 jobs:
   a:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: "set -e; unzip -o website-pro-patches.zip -d /tmp/p; find /tmp/p -maxdepth 3; D=$(find /tmp/p -type d \\( -name clinic -o -name hakeemarshad -o -name hakeem-muhammad-arshad-shifakhana -o -name hakeem \\) | head -1); test -n \"$D\"; cp -R \"$D\"/. .; rm -f ads.txt website-pro-patches.zip .github/workflows/apply-patches.yml; git config user.name Rehman; git config user.email actions@github.com; git add -A; git commit -m 'Apply website pro-update patches'; git push"
+      - run: |
+          printf 'User-agent: *\nAllow: /\nSitemap: https://hakeemarshad.vercel.app/sitemap.xml\n' > robots.txt
+          printf '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://hakeemarshad.vercel.app/</loc></url></urlset>\n' > sitemap.xml
+          printf '# Hakeem Muhammad Arshad Shifakhana\nTraditional Unani and herbal care. Website: https://hakeemarshad.vercel.app/\n' > llms.txt
+          rm -f ads.txt website-pro-patches.zip .github/workflows/apply-patches.yml
+          git config user.name Rehman; git config user.email actions@github.com; git add -A; git commit -m 'Add SEO files (pro update)'; git push
